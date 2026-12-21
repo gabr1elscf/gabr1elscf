@@ -92,10 +92,14 @@ As métricas refletem os repositórios públicos e a quantidade de código ident
 
 <p align="center"><sub>Aprendizado, prática e desenvolvimento de software.</sub></p>
 
-<h2 align="center">Cobrinha</h2>
+<h2 align="center">Minhas contribuições</h2>
 
 <p align="center">
-  <img src="assets/snake.svg" width="100%" alt="Animação decorativa de uma cobrinha verde neon comendo quadrados azuis.">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gabr1elscf/gabr1elscf/output/assets/snake/github-contribution-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gabr1elscf/gabr1elscf/output/assets/snake/github-contribution-snake-light.svg">
+    <img src="https://raw.githubusercontent.com/gabr1elscf/gabr1elscf/output/assets/snake/github-contribution-snake-light.svg" width="100%" alt="Cobrinha verde neon comendo quadrados azuis do meu histórico real de contribuições no GitHub.">
+  </picture>
 </p>
 
-<p align="center"><sub>Animação decorativa · SVG local</sub></p>
+<p align="center"><sub>Histórico disponibilizado pelo GitHub · atualização diária com <a href="https://github.com/Platane/snk">Platane/snk</a></sub></p>

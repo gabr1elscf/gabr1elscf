@@ -21,10 +21,12 @@ O ícone Leaflet vem de [Simple Icons 11.0.0](https://github.com/simple-icons/si
 
 O [banner](banner.png) foi fornecido pelo titular e armazenado sem edição, recorte ou recompressão. A identidade de conteúdo foi conferida por SHA-256 antes e depois da organização do arquivo. O README informa somente a largura para manter a proporção original.
 
-## Cobrinha decorativa
+## Cobrinha de contribuições
 
-O arquivo [snake.svg](snake.svg) contém uma animação própria em SVG/SMIL, com cobrinha verde neon `#00FF66` e quadrados em tons de azul, incluindo `#1BA9FF`. O desenho é decorativo e não representa contribuições reais.
+O workflow [snake.yml](../.github/workflows/snake.yml) usa Platane/snk para gerar SVGs com o histórico real disponibilizado pelo GitHub. O usuário é identificado por `github.repository_owner`. A cobrinha usa verde neon `#00FF66`; os quadrados usam tons de azul, incluindo `#1BA9FF`.
 
-A cobrinha percorre o tabuleiro, os quadrados azuis desaparecem ao serem alcançados e reaparecem no fim do ciclo. O SVG inclui cores para temas claro e escuro e funciona como imagem local, sem scripts, APIs, tokens, fontes remotas ou GitHub Actions.
+Há versões para temas claro e escuro, selecionadas pelo elemento `<picture>`. Os arquivos ficam em `assets/snake/` na branch `output`, com histórico preservado. O README aponta para essa branch por URLs absolutas. A coleta respeita o acesso do token e a visibilidade de contribuições disponibilizada pelo GitHub.
 
-A versão anterior na branch `output` foi preservada como histórico, mas não é utilizada no README. O workflow anterior foi removido para interromper suas execuções agendadas.
+O workflow executa diariamente às 06:17 UTC (03:17 em Brasília), quando sua configuração muda em `main`, e manualmente em **Actions → Atualizar cobrinha de contribuições → Run workflow**. Usa `GITHUB_TOKEN`, permissão `contents: write` restrita ao job e Actions fixadas por SHA. Não exige cadastrar token pessoal ou ativar GitHub Pages.
+
+O arquivo decorativo [snake.svg](snake.svg) foi preservado como alternativa, mas não é utilizado no README.
