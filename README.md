@@ -1,6 +1,8 @@
 <a name="inicio"></a>
 
-<img src="assets/banner.png" width="100%" alt="Banner de Gabriel, com elementos de desenvolvimento de software em azul, verde e ciano.">
+<p align="center">
+  <img src="./assets/banner-frame.svg" width="92%" alt="Banner de Gabriel, com elementos de desenvolvimento de software em azul, verde e ciano.">
+</p>
 
 <p align="center">
   <img src="assets/typing.svg" width="560" alt="Hi, I'm Gabriel! Welcome to my GitHub profile :)">
