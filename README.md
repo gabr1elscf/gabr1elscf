@@ -53,39 +53,14 @@ Tecnologias presentes nos meus repositórios:
 
 ## Projetos acadêmicos
 
-### [Portal Prefeitura](https://github.com/ICEI-PUC-Minas-PMGES-TI/pmg-es-2026-2-ti3-9577100-algoritmos-e-dados)
+<p align="center">
+  <a href="https://github.com/ICEI-PUC-Minas-PMGES-TI/pmg-es-2026-2-ti3-9577100-algoritmos-e-dados"><img src="assets/projects/cards/portal-prefeitura.svg" width="400" alt="Portal Prefeitura - projeto em equipe"></a>
+  <a href="https://github.com/gabr1elscf/InfraSports-Hospedagem"><img src="assets/projects/cards/infrasports.svg" width="400" alt="InfraSports - projeto em equipe"></a>
+  <a href="https://github.com/gabr1elscf/HotelDescansoGarantido"><img src="assets/projects/cards/hotel-descanso-garantido.svg" width="400" alt="Hotel Descanso Garantido - projeto em equipe"></a>
+  <a href="https://github.com/ICEI-PUC-Minas-PMGES-TI/pmg-es-2026-1-ti2-3740100-frametech"><img src="assets/projects/cards/frametech.svg" width="400" alt="FrameTech - projeto em equipe"></a>
+</p>
 
-<p><a href="https://github.com/ICEI-PUC-Minas-PMGES-TI/pmg-es-2026-2-ti3-9577100-algoritmos-e-dados"><img src="assets/projects/portal-prefeitura.png" width="72" alt="Logo do Portal Prefeitura"></a></p>
-
-**Projeto em equipe.** Modernização de um portal para divulgação de editais, programas de governo e comunicados oficiais, com foco em usabilidade, desempenho e acesso por dispositivos móveis.
-
-**Tecnologias:** PHP · Laravel · MySQL
-
-<sub>Repositório privado: acesso restrito a pessoas autorizadas.</sub>
-
-### [InfraSports](https://github.com/gabr1elscf/InfraSports-Hospedagem)
-
-<p><a href="https://github.com/gabr1elscf/InfraSports-Hospedagem"><img src="assets/projects/infrasports.png" width="180" alt="Logo do InfraSports"></a></p>
-
-**Projeto em equipe.** Plataforma para descobrir espaços esportivos em Belo Horizonte. Reúne mapa interativo, busca, avaliações, favoritos, cadastro de espaços e organização de treinos.
-
-**Tecnologias:** JavaScript · HTML · CSS · Node.js · Express · Leaflet · json-server
-
-### [Hotel Descanso Garantido](https://github.com/gabr1elscf/HotelDescansoGarantido)
-
-<p><a href="https://github.com/gabr1elscf/HotelDescansoGarantido"><img src="assets/projects/hotel-descanso-garantido.png" width="360" alt="Logo do Hotel Descanso Garantido"></a></p>
-
-**Projeto em equipe.** Sistema de gerenciamento hoteleiro pelo terminal, com cadastro de clientes, funcionários e quartos, controle de estadias, prevenção de conflitos de hospedagem e programa de fidelidade.
-
-**Tecnologias:** C++17 · biblioteca padrão · arquivos binários · CMake/CTest
-
-### [FrameTech](https://github.com/ICEI-PUC-Minas-PMGES-TI/pmg-es-2026-1-ti2-3740100-frametech)
-
-<p><a href="https://github.com/ICEI-PUC-Minas-PMGES-TI/pmg-es-2026-1-ti2-3740100-frametech"><img src="assets/projects/frametech.png" width="300" alt="Logo do FrameTech"></a></p>
-
-**Projeto em equipe.** Plataforma para centralizar a solicitação de serviços, o envio de propostas e o acompanhamento do atendimento, facilitando a comunicação entre clientes e prestadores.
-
-**Tecnologias:** React · Vite · Java · Spring Boot · PostgreSQL
+<sub>Portal Prefeitura: repositório privado, com acesso restrito a pessoas autorizadas.</sub>
 
 [Explorar todos os repositórios →](https://github.com/gabr1elscf?tab=repositories)
 
