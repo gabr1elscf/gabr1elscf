@@ -30,6 +30,8 @@ PROJECTS = [
 
 def generate(slug, title, color, lines, technologies, link_label):
     logo = b64encode((ROOT / 'assets/projects' / f'{slug}.png').read_bytes()).decode('ascii')
+    is_hotel = slug == 'hotel-descanso-garantido'
+    logo_box = 'x="309" y="12" width="92" height="48"' if is_hotel else 'x="347" y="17" width="54" height="45"'
     result = [
         '<svg xmlns="http://www.w3.org/2000/svg" width="420" height="204" viewBox="0 0 420 204" role="img" aria-labelledby="title desc">',
         f'<title id="title">{escape(title)} - projeto em equipe</title>',
@@ -40,8 +42,8 @@ def generate(slug, title, color, lines, technologies, link_label):
         f'<g clip-path="url(#card)"><rect width="6" height="204" fill="{color}"/></g>',
         f'<text class="title" x="24" y="34" font-size="18" font-weight="700">{escape(title)}</text>',
         f'<text x="24" y="56" fill="{color}" font-size="11" font-weight="600" letter-spacing=".5">PROJETO ACADÊMICO / EM EQUIPE</text>',
-        '<rect x="343" y="13" width="62" height="53" rx="8" fill="#f5f8fb" stroke="#d8e3ed"/>',
-        f'<image x="347" y="17" width="54" height="45" preserveAspectRatio="xMidYMid meet" href="data:image/png;base64,{logo}"/>',
+        '' if is_hotel else '<rect x="343" y="13" width="62" height="53" rx="8" fill="#f5f8fb" stroke="#d8e3ed"/>',
+        f'<image {logo_box} preserveAspectRatio="xMidYMid meet" href="data:image/png;base64,{logo}"/>',
     ]
     for i, line in enumerate(lines):
         result.append(f'<text class="body" x="24" y="{91+i*19}" font-size="13">{escape(line)}</text>')
