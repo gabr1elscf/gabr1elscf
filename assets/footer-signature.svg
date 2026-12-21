@@ -1,55 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="210" viewBox="0 0 1000 210" role="img" aria-labelledby="title desc">
-  <title id="title">Gabriel - Desenvolvimento Backend e Full-Stack</title>
-  <desc id="desc">Assinatura de Gabriel de Sousa Carvalho Ferreira. Engenharia de Software na PUC Minas, Belo Horizonte. Transformando ideias em software.</desc>
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="640" height="154" viewBox="0 0 640 154" role="img" aria-labelledby="title desc">
+  <title id="title">Gabriel Sousa - Desenvolvimento Backend e Full-Stack</title>
+  <desc id="desc">Gabriel de Sousa Carvalho Ferreira. Foco em desenvolvimento Backend e Full-Stack. Graduando em Engenharia de Software na PUC Minas.</desc>
   <defs>
-    <linearGradient id="background" x2="0" y2="1">
-      <stop stop-color="#060c15"/>
-      <stop offset="1" stop-color="#091b25"/>
-    </linearGradient>
-    <radialGradient id="glow" cx="50%" cy="110%" r="80%">
-      <stop stop-color="#00FF66" stop-opacity=".13"/>
-      <stop offset=".48" stop-color="#1BA9FF" stop-opacity=".1"/>
-      <stop offset="1" stop-color="#071321" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="signature" x1="0" y1="0" x2="1" y2="0">
-      <stop stop-color="#1BA9FF"/>
-      <stop offset=".55" stop-color="#29e0d6"/>
-      <stop offset="1" stop-color="#00FF66"/>
-    </linearGradient>
-    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
-      <stop stop-color="#1BA9FF" stop-opacity="0"/>
-      <stop offset=".35" stop-color="#1BA9FF" stop-opacity=".65"/>
-      <stop offset=".65" stop-color="#00FF66" stop-opacity=".65"/>
-      <stop offset="1" stop-color="#00FF66" stop-opacity="0"/>
-    </linearGradient>
-    <clipPath id="bounds"><rect x=".5" y=".5" width="999" height="209" rx="18"/></clipPath>
+    <linearGradient id="accent"><stop stop-color="#1BA9FF"/><stop offset=".5" stop-color="#00D9EF"/><stop offset="1" stop-color="#00FF66"/></linearGradient>
   </defs>
-  <style>
-    .signature{font-family:"Cascadia Code","Fira Code",Consolas,monospace;font-weight:700;letter-spacing:1.5px;fill:url(#signature);stroke:#4be6ca;stroke-width:.5;stroke-dasharray:700;animation:write 3.2s ease both}
-    .rule{stroke-dasharray:840;animation:draw 2.2s ease .8s both}
-    .caption{animation:appear 1.5s ease 1.5s both}
-    @keyframes write{from{stroke-dashoffset:700;fill-opacity:0}65%{stroke-dashoffset:0;fill-opacity:0}to{stroke-dashoffset:0;fill-opacity:1}}
-    @keyframes draw{from{stroke-dashoffset:840;opacity:0}to{stroke-dashoffset:0;opacity:1}}
-    @keyframes appear{from{opacity:0;transform:translateY(3px)}to{opacity:1;transform:translateY(0)}}
-    @media(prefers-reduced-motion:reduce){.signature,.rule,.caption{animation:none}.particles{display:none}}
-  </style>
-  <g clip-path="url(#bounds)">
-    <rect width="1000" height="210" rx="18" fill="url(#background)"/>
-    <rect width="1000" height="210" rx="18" fill="url(#glow)"/>
-    <g class="particles" fill="#1BA9FF" opacity=".6">
-      <circle cx="136" cy="183" r="1.1"><animate attributeName="cy" values="195;55" dur="8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.6;0" dur="8s" repeatCount="indefinite"/></circle>
-      <circle cx="220" cy="177" r="1.4"><animate attributeName="cy" values="205;83" dur="9s" begin="-3s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.5;0" dur="9s" begin="-3s" repeatCount="indefinite"/></circle>
-      <circle cx="330" cy="172" r="1"><animate attributeName="cy" values="205;40" dur="10s" begin="-5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.6;0" dur="10s" begin="-5s" repeatCount="indefinite"/></circle>
-      <circle cx="680" cy="181" r="1.1" fill="#00FF66"><animate attributeName="cy" values="205;70" dur="8s" begin="-2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.6;0" dur="8s" begin="-2s" repeatCount="indefinite"/></circle>
-      <circle cx="775" cy="160" r="1.4" fill="#00FF66"><animate attributeName="cy" values="195;36" dur="11s" begin="-6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.5;0" dur="11s" begin="-6s" repeatCount="indefinite"/></circle>
-      <circle cx="870" cy="185" r="1"><animate attributeName="cy" values="205;95" dur="9s" begin="-4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.7;0" dur="9s" begin="-4s" repeatCount="indefinite"/></circle>
-    </g>
-    <text class="signature" x="500" y="93" font-size="72" text-anchor="middle">Gabriel</text>
-    <path class="rule" d="M80 116H920" fill="none" stroke="url(#rule)"/>
-    <circle class="caption" cx="500" cy="116" r="2.5" fill="#c3ffdf"/>
-    <g class="caption" text-anchor="middle">
-      <text x="500" y="153" font-family="'Segoe UI',Arial,sans-serif" font-size="22" font-weight="500" fill="#e6f3fa">Transformando ideias em software.</text>
-      <text x="500" y="183" font-family="Consolas,monospace" font-size="11" letter-spacing="2" fill="#99b9c9">BACKEND / FULL-STACK · ENGENHARIA DE SOFTWARE · PUC MINAS</text>
-    </g>
+  <rect x=".5" y=".5" width="639" height="153" rx="14" fill="#0B141E" stroke="#203443"/>
+  <path d="M244 1H396" stroke="url(#accent)" stroke-width="2"/>
+  <g font-family="'Segoe UI',Arial,sans-serif" text-anchor="middle">
+    <text x="320" y="45" fill="#E3EDF5" font-size="26" font-weight="600">Gabriel Sousa</text>
+    <text x="320" y="84" fill="#00D9EF" font-size="28" font-weight="600">Backend &amp; Full-Stack</text>
+    <text x="320" y="119" fill="#A6BDCE" font-size="18">Engenharia de Software · PUC Minas</text>
   </g>
 </svg>
