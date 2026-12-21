@@ -126,5 +126,5 @@ Minha formação conecta fundamentos de programação à construção de aplica�
 </p>
 
 <p align="center">
-  <img src="./assets/footer-signature.svg" width="100%" alt="Gabriel Sousa - Backend e Full-Stack. Graduando em Engenharia de Software na PUC Minas.">
+  <img src="./assets/footer-signature.svg" width="100%" alt="Trilhas de luz animadas em azul, ciano e verde.">
 </p>

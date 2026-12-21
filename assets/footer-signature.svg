@@ -1,14 +1,26 @@
-﻿<svg xmlns="http://www.w3.org/2000/svg" width="640" height="154" viewBox="0 0 640 154" role="img" aria-labelledby="title desc">
-  <title id="title">Gabriel Sousa - Desenvolvimento Backend e Full-Stack</title>
-  <desc id="desc">Gabriel de Sousa Carvalho Ferreira. Foco em desenvolvimento Backend e Full-Stack. Graduando em Engenharia de Software na PUC Minas.</desc>
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="110" viewBox="0 0 1000 110" role="img" aria-labelledby="title">
+  <title id="title">Encerramento abstrato com trilhas de luz em azul, ciano e verde</title>
   <defs>
-    <linearGradient id="accent"><stop stop-color="#1BA9FF"/><stop offset=".5" stop-color="#00D9EF"/><stop offset="1" stop-color="#00FF66"/></linearGradient>
+    <linearGradient id="blue"><stop stop-color="#1BA9FF" stop-opacity="0"/><stop offset=".35" stop-color="#1BA9FF" stop-opacity=".5"/><stop offset=".7" stop-color="#00D9EF" stop-opacity=".7"/><stop offset="1" stop-color="#00D9EF" stop-opacity="0"/></linearGradient>
+    <linearGradient id="green"><stop stop-color="#00D9EF" stop-opacity="0"/><stop offset=".6" stop-color="#00FF66" stop-opacity=".55"/><stop offset="1" stop-color="#00FF66" stop-opacity="0"/></linearGradient>
+    <radialGradient id="haze" cx="50%" cy="75%" r="50%"><stop stop-color="#1BA9FF" stop-opacity=".11"/><stop offset="1" stop-color="#1BA9FF" stop-opacity="0"/></radialGradient>
+    <path id="trail-a" d="M0 20C180 20 240 85 430 75S740 14 1000 50"/>
+    <path id="trail-b" d="M0 80C210 105 290 35 500 52S800 95 1000 28"/>
+    <path id="trail-c" d="M0 52C250 5 330 102 590 78S810 40 1000 75"/>
   </defs>
-  <rect x=".5" y=".5" width="639" height="153" rx="14" fill="#0B141E" stroke="#203443"/>
-  <path d="M244 1H396" stroke="url(#accent)" stroke-width="2"/>
-  <g font-family="'Segoe UI',Arial,sans-serif" text-anchor="middle">
-    <text x="320" y="45" fill="#E3EDF5" font-size="26" font-weight="600">Gabriel Sousa</text>
-    <text x="320" y="84" fill="#00D9EF" font-size="28" font-weight="600">Backend &amp; Full-Stack</text>
-    <text x="320" y="119" fill="#A6BDCE" font-size="18">Engenharia de Software · PUC Minas</text>
+  <style>@media(prefers-reduced-motion:reduce){.motion{display:none}}</style>
+  <ellipse cx="500" cy="67" rx="470" ry="43" fill="url(#haze)"/>
+  <g fill="none" stroke-linecap="round">
+    <use href="#trail-a" stroke="url(#blue)" stroke-width="12" opacity=".07"/>
+    <use href="#trail-a" stroke="url(#blue)" stroke-width="1.5"/>
+    <use href="#trail-b" stroke="url(#green)" stroke-width="1"/>
+    <use href="#trail-c" stroke="url(#blue)" stroke-width=".8" opacity=".4"/>
+    <use class="motion" href="#trail-a" stroke="url(#blue)" stroke-width="2.5" stroke-dasharray="70 1100">
+      <animate attributeName="stroke-dashoffset" from="1170" to="0" dur="10s" repeatCount="indefinite"/>
+    </use>
+  </g>
+  <g class="motion">
+    <circle r="2" fill="#00D9EF"><animateMotion dur="12s" repeatCount="indefinite"><mpath href="#trail-a"/></animateMotion><animate attributeName="opacity" values="0;.8;.8;0" keyTimes="0;.2;.8;1" dur="12s" repeatCount="indefinite"/></circle>
+    <circle r="1.6" fill="#00FF66"><animateMotion dur="16s" begin="-6s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#trail-b"/></animateMotion><animate attributeName="opacity" values="0;.7;.7;0" keyTimes="0;.2;.8;1" dur="16s" begin="-6s" repeatCount="indefinite"/></circle>
   </g>
 </svg>
