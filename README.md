@@ -1,16 +1,89 @@
-## Hi there 👋
+<img src="assets/banner.png" width="100%" alt="Banner de Gabriel, com elementos de desenvolvimento de software em azul, verde e ciano.">
 
-<!--
-**gabr1elscf/gabr1elscf** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Gabriel de Sousa Carvalho Ferreira</h1>
+<p align="center"><strong>Engenharia de Software · PUC Minas</strong><br>Desenvolvimento web e sistemas de gestão</p>
 
-Here are some ideas to get you started:
+<p align="center">
+<a href="#sobre-mim">Sobre</a> &nbsp;·&nbsp; <a href="#tecnologias-e-ferramentas">Tecnologias</a> &nbsp;·&nbsp; <a href="#projetos-em-destaque">Projetos</a> &nbsp;·&nbsp; <a href="#estatísticas-do-github">Estatísticas</a> &nbsp;·&nbsp; <a href="#contato">Contato</a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Sobre mim
+
+Sou estudante de **Engenharia de Software na PUC Minas**. Meu portfólio reúne projetos acadêmicos e aplicações de gestão em **C++, Java e JavaScript**, com interfaces web e de terminal.
+
+No InfraSports, participo de um projeto em equipe voltado à descoberta de espaços esportivos em Belo Horizonte. Também desenvolvo sistemas para gerenciamento hoteleiro e controle de estoque, explorando organização do código, validação de dados, persistência local e testes.
+
+Minha formação conecta fundamentos de programação à construção de aplicações para problemas do cotidiano.
+
+## Tecnologias e ferramentas
+
+Tecnologias presentes nos repositórios em destaque:
+
+**Linguagens e interface web**
+
+<p>
+<img src="assets/icons/cplusplus.svg" width="36" height="36" alt="C++" title="C++"> &nbsp;
+<img src="assets/icons/java.svg" width="36" height="36" alt="Java" title="Java"> &nbsp;
+<img src="assets/icons/javascript.svg" width="36" height="36" alt="JavaScript" title="JavaScript"> &nbsp;
+<img src="assets/icons/html5.svg" width="36" height="36" alt="HTML5" title="HTML5"> &nbsp;
+<img src="assets/icons/css3.svg" width="36" height="36" alt="CSS3" title="CSS3">
+</p>
+
+**Ambiente, bibliotecas e ferramentas**
+
+<p>
+<img src="assets/icons/nodejs.svg" width="36" height="36" alt="Node.js" title="Node.js"> &nbsp;
+<img src="assets/icons/express.svg" width="36" height="36" alt="Express" title="Express"> &nbsp;
+<img src="assets/icons/leaflet.svg" width="36" height="36" alt="Leaflet" title="Leaflet"> &nbsp;
+<img src="assets/icons/cmake.svg" width="36" height="36" alt="CMake" title="CMake"> &nbsp;
+<img src="assets/icons/git.svg" width="36" height="36" alt="Git" title="Git">
+</p>
+
+**Dados:** arquivos binários nos sistemas em C++ e Java; JSON e json-server no InfraSports. Os projetos apresentados utilizam persistência local, sem um SGBD relacional.
+
+## Projetos em destaque
+
+### [InfraSports](https://github.com/gabr1elscf/InfraSports-Hospedagem)
+
+Plataforma acadêmica em equipe para descobrir espaços esportivos em Belo Horizonte. Reúne mapa interativo, busca, avaliações, favoritos, cadastro de espaços e organização de treinos.
+
+**Tecnologias:** JavaScript · HTML · CSS · Node.js · Express · Leaflet · json-server
+
+### [Hotel Descanso Garantido](https://github.com/gabr1elscf/HotelDescansoGarantido)
+
+Sistema de gerenciamento hoteleiro pelo terminal, com cadastro de clientes, funcionários e quartos, controle de estadias, prevenção de conflitos de hospedagem e programa de fidelidade.
+
+**Tecnologias:** C++17 · biblioteca padrão · arquivos binários · CMake/CTest
+
+### [Estoque Fácil](https://github.com/gabr1elscf/ProjetoWeb1)
+
+Aplicação de terminal para gerenciar produtos e categorias, registrar entradas e saídas, acompanhar estoque mínimo e consultar movimentações. Inclui relatórios CSV e persistência local.
+
+**Tecnologias:** Java 17 · biblioteca padrão · arquivos binários · PowerShell
+
+[Explorar todos os repositórios →](https://github.com/gabr1elscf?tab=repositories)
+
+## Estatísticas do GitHub
+
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/github-metrics-mobile.svg">
+  <img src="assets/github-metrics.svg" width="100%" alt="Resumo dos repositórios públicos e distribuição das linguagens por bytes. Valores e data da consulta disponíveis no relatório textual abaixo.">
+</picture>
+
+[Consultar os números e a metodologia](assets/github-metrics.md)
+
+As métricas refletem os repositórios públicos e a quantidade de código identificada pela API do GitHub; não representam nível de domínio das linguagens. A data da coleta aparece no painel.
+
+**Histórico de contribuições:** [acompanhe minha atividade no GitHub](https://github.com/gabr1elscf?tab=overview). O perfil está com a atividade privada na consulta inicial; por isso, não exibo contagens ou sequências de contribuições não verificáveis.
+
+## Contato
+
+<p>
+<a href="https://www.linkedin.com/in/gabriel-de-sousa-b3629335b/">LinkedIn</a> &nbsp;·&nbsp;
+<a href="mailto:gabriel.scferreira@hotmail.com">gabriel.scferreira@hotmail.com</a> &nbsp;·&nbsp;
+<a href="https://github.com/gabr1elscf">GitHub</a>
+</p>
+
+---
+
+<p align="center"><sub>Aprendizado, prática e desenvolvimento de software.</sub></p>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 473" role="img" aria-labelledby="title desc">
+<title id="title">GitHub público · gabr1elscf</title>
+<desc id="desc">4 repositórios públicos, 3 projetos próprios e 0 estrelas. Linguagens por bytes de código. Coleta: 21/12/2026 01:38 UTC.</desc>
+<rect x="1" y="1" width="758" height="471" rx="14" fill="#071321" stroke="#174764"/>
+<path d="M24 1h210" stroke="#39ff14" stroke-width="2"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="28" y="37" fill="#00d9ef" font-size="18" font-weight="600">GITHUB / VISÃO PÚBLICA</text>
+<text x="28" y="84" fill="#f0f6fc" font-size="30" font-weight="700">4</text><text x="28" y="108" fill="#a8bfd3" font-size="14">Repositórios</text>
+<text x="280" y="84" fill="#f0f6fc" font-size="30" font-weight="700">3</text><text x="280" y="108" fill="#a8bfd3" font-size="14">Projetos próprios</text>
+<text x="532" y="84" fill="#f0f6fc" font-size="30" font-weight="700">0</text><text x="532" y="108" fill="#a8bfd3" font-size="14">Estrelas recebidas</text>
+<text x="28" y="149" fill="#f0f6fc" font-size="16">Linguagens · distribuição por bytes</text>
+<text x="28" y="178" fill="#c4d7e7" font-size="14">Java</text><rect x="170" y="167" width="480" height="8" rx="4" fill="#142a3f"/><rect x="170" y="167" width="182.14" height="8" rx="4" fill="#00d9ef"/><text x="730" y="178" text-anchor="end" fill="#00d9ef" font-size="14">37.9%</text>
+<text x="28" y="214" fill="#c4d7e7" font-size="14">JavaScript</text><rect x="170" y="203" width="480" height="8" rx="4" fill="#142a3f"/><rect x="170" y="203" width="140.83" height="8" rx="4" fill="#39ff14"/><text x="730" y="214" text-anchor="end" fill="#39ff14" font-size="14">29.3%</text>
+<text x="28" y="250" fill="#c4d7e7" font-size="14">HTML</text><rect x="170" y="239" width="480" height="8" rx="4" fill="#142a3f"/><rect x="170" y="239" width="61.65" height="8" rx="4" fill="#168cff"/><text x="730" y="250" text-anchor="end" fill="#168cff" font-size="14">12.8%</text>
+<text x="28" y="286" fill="#c4d7e7" font-size="14">CSS</text><rect x="170" y="275" width="480" height="8" rx="4" fill="#142a3f"/><rect x="170" y="275" width="47.45" height="8" rx="4" fill="#a6c8ff"/><text x="730" y="286" text-anchor="end" fill="#a6c8ff" font-size="14">9.9%</text>
+<text x="28" y="322" fill="#c4d7e7" font-size="14">C++</text><rect x="170" y="311" width="480" height="8" rx="4" fill="#142a3f"/><rect x="170" y="311" width="38.84" height="8" rx="4" fill="#68ded1"/><text x="730" y="322" text-anchor="end" fill="#68ded1" font-size="14">8.1%</text>
+<text x="28" y="358" fill="#c4d7e7" font-size="14">Python</text><rect x="170" y="347" width="480" height="8" rx="4" fill="#142a3f"/><rect x="170" y="347" width="6.38" height="8" rx="4" fill="#b0c4de"/><text x="730" y="358" text-anchor="end" fill="#b0c4de" font-size="14">1.3%</text>
+<text x="28" y="394" fill="#c4d7e7" font-size="14">PowerShell</text><rect x="170" y="383" width="480" height="8" rx="4" fill="#142a3f"/><rect x="170" y="383" width="2.02" height="8" rx="4" fill="#7899bd"/><text x="730" y="394" text-anchor="end" fill="#7899bd" font-size="14">0.4%</text>
+<text x="28" y="430" fill="#c4d7e7" font-size="14">CMake</text><rect x="170" y="419" width="480" height="8" rx="4" fill="#142a3f"/><rect x="170" y="419" width="0.70" height="8" rx="4" fill="#00d9ef"/><text x="730" y="430" text-anchor="end" fill="#00d9ef" font-size="14">0.1%</text>
+<text x="28" y="457" fill="#a8bfd3" font-size="12">API GitHub · 21/12/2026 01:38 UTC</text></g></svg>
