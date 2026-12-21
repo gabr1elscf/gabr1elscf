@@ -13,11 +13,17 @@
 
 ## Sobre mim
 
-Sou estudante de **Engenharia de Software na PUC Minas**. Meu portfólio reúne projetos acadêmicos e aplicações de gestão em **C++, Java e JavaScript**, com interfaces web e de terminal.
+Sou **Gabriel de Sousa Carvalho Ferreira**, estudante de **Engenharia de Software na PUC Minas, em Belo Horizonte**. Meu foco é **Desenvolvimento Backend e Full-Stack**, com Java 21, Spring Boot, PostgreSQL, Redis, RabbitMQ, Docker, PHP/Laravel 11 e React.
 
 No InfraSports, participo de um projeto em equipe voltado à descoberta de espaços esportivos em Belo Horizonte. Também desenvolvo sistemas para gerenciamento hoteleiro e controle de estoque, explorando organização do código, validação de dados, persistência local e testes.
 
 Minha formação conecta fundamentos de programação à construção de aplicações para problemas do cotidiano.
+
+<p align="center">
+  <img src="./img/ask-replay.svg" width="100%" alt="Terminal animado com perguntas e respostas predefinidas sobre Gabriel, sua stack e seus projetos.">
+</p>
+
+<sub>Replay visual com respostas predefinidas. O classificador é ilustrativo e não executa uma IA.</sub>
 
 ## Tecnologias e ferramentas
 
@@ -82,6 +88,14 @@ Tecnologias presentes nos meus repositórios:
 **Tecnologias:** React · Vite · Java · Spring Boot · PostgreSQL
 
 [Explorar todos os repositórios →](https://github.com/gabr1elscf?tab=repositories)
+
+## Desenvolvimento em terminal
+
+<p align="center">
+  <img src="./img/agent-loop.svg" width="100%" alt="Logs simulados de build, testes, containers e integração contínua dos projetos acadêmicos.">
+</p>
+
+<sub>Demonstração visual do fluxo de desenvolvimento. Os logs são simulados e não representam resultados de testes, deploys ou status reais do GitHub Actions.</sub>
 
 ## Estatísticas do GitHub
 

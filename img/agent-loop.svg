@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="430" viewBox="0 0 720 430" role="img" aria-labelledby="title desc">
+<title id="title">gabr1elscf / agent-loop.log</title>
+<desc id="desc">Replay visual simulado. Nao e um terminal interativo nem uma medicao em tempo real. Desenho proprio com referencia visual em dalin.dev.</desc>
+<g font-family="'Fira Code', 'Cascadia Code', Consolas, monospace">
+<rect x="1" y="1" width="718" height="428" rx="12" fill="#0d1117" stroke="#303b48"/>
+<path d="M13 1H707Q719 1 719 13V38H1V13Q1 1 13 1" fill="#161b22"/>
+<path d="M1 38H719" stroke="#303b48"/>
+<circle cx="20" cy="20" r="5" fill="#ff5f57"/><circle cx="38" cy="20" r="5" fill="#febc2e"/><circle cx="56" cy="20" r="5" fill="#28c840"/>
+<text x="80" y="24" fill="#93a5b8" font-size="12" >gabr1elscf / agent-loop.log</text>
+<text x="700" y="24" fill="#00FF66" font-size="11" text-anchor="end">SIMULADO</text>
+<g><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.022222;0.032222;0.94;1" dur="18s" calcMode="linear" repeatCount="indefinite"/>
+<text x="22" y="70" fill="#93a5b8" font-size="12" >[00:01]</text>
+<text x="87" y="70" fill="#1BA9FF" font-size="13" >frametech</text>
+<text x="190" y="70" fill="#1BA9FF" font-size="13" >Java 21 / Spring Boot: build iniciado</text>
+</g>
+<g><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.083333;0.093333;0.94;1" dur="18s" calcMode="linear" repeatCount="indefinite"/>
+<text x="22" y="94" fill="#93a5b8" font-size="12" >[00:03]</text>
+<text x="87" y="94" fill="#1BA9FF" font-size="13" >testes</text>
+<text x="190" y="94" fill="#00FF66" font-size="13" >JUnit + Mockito: exemplo de suite OK</text>
+</g>
+<g><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.144444;0.154444;0.94;1" dur="18s" calcMode="linear" repeatCount="indefinite"/>
+<text x="22" y="118" fill="#93a5b8" font-size="12" >[00:05]</text>
+<text x="87" y="118" fill="#1BA9FF" font-size="13" >dados</text>
+<text x="190" y="118" fill="#1BA9FF" font-size="13" >PostgreSQL / Redis: conexoes OK</text>
+</g>
+<g><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.205556;0.215556;0.94;1" dur="18s" calcMode="linear" repeatCount="indefinite"/>
+<text x="22" y="142" fill="#93a5b8" font-size="12" >[00:07]</text>
+<text x="87" y="142" fill="#1BA9FF" font-size="13" >eventos</text>
+<text x="190" y="142" fill="#1BA9FF" font-size="13" >RabbitMQ: fila de exemplo pronta</text>
+</g>
+<g><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.266667;0.276667;0.94;1" dur="18s" calcMode="linear" repeatCount="indefinite"/>
+<text x="22" y="166" fill="#93a5b8" font-size="12" >[00:09]</text>
+<text x="87" y="166" fill="#1BA9FF" font-size="13" >containers</text>
+<text x="190" y="166" fill="#00FF66" font-size="13" >Docker: imagem de demonstracao criada</text>
+</g>
+<g><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.327778;0.337778;0.94;1" dur="18s" calcMode="linear" repeatCount="indefinite"/>
+<text x="22" y="190" fill="#93a5b8" font-size="12" >[00:11]</text>
+<text x="87" y="190" fill="#1BA9FF" font-size="13" >portal</text>
+<text x="190" y="190" fill="#00FF66" font-size="13" >Laravel 11 / MySQL: build de exemplo OK</text>
+</g>
+<g><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.388889;0.398889;0.94;1" dur="18s" calcMode="linear" repeatCount="indefinite"/>
+<text x="22" y="214" fill="#93a5b8" font-size="12" >[00:13]</text>
+<text x="87" y="214" fill="#1BA9FF" font-size="13" >infrasports</text>
+<text x="190" y="214" fill="#00FF66" font-size="13" >Node.js: verificacao de exemplo OK</text>
+</g>
+<g><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.450000;0.460000;0.94;1" dur="18s" calcMode="linear" repeatCount="indefinite"/>
+<text x="22" y="238" fill="#93a5b8" font-size="12" >[00:15]</text>
+<text x="87" y="238" fill="#1BA9FF" font-size="13" >hotel</text>
+<text x="190" y="238" fill="#00FF66" font-size="13" >C++: verificacao de exemplo OK</text>
+</g>
+<g><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.511111;0.521111;0.94;1" dur="18s" calcMode="linear" repeatCount="indefinite"/>
+<text x="22" y="262" fill="#93a5b8" font-size="12" >[00:17]</text>
+<text x="87" y="262" fill="#1BA9FF" font-size="13" >ci</text>
+<text x="190" y="262" fill="#00FF66" font-size="13" >GitHub Actions: pipeline ilustrativo OK</text>
+</g>
+<path d="M20 287H700" stroke="#25303c"/>
+<text x="24" y="313" fill="#1BA9FF" font-size="14" >build.loop</text>
+<text x="700" y="313" fill="#93a5b8" font-size="11" text-anchor="end">BUILD &gt; TESTE &gt; PACOTE &gt; DEPLOY</text>
+<rect x="24" y="330" width="672" height="9" rx="4" fill="#1b2938"/>
+<rect x="24" y="330" width="672" height="9" rx="4" fill="#00FF66"><animate attributeName="width" values="0;672;672;0" keyTimes="0;.8;.94;1" dur="18s" calcMode="linear" repeatCount="indefinite"/></rect>
+<text x="24" y="367" fill="#e6edf3" font-size="14" >Projetos em equipe / pratica de desenvolvimento</text>
+<text x="24" y="400" fill="#93a5b8" font-size="12" >LOGS SIMULADOS - nao indicam deploys ou testes reais.</text>
+</g></svg>
