@@ -8,7 +8,7 @@
 <p align="center"><strong>Engenharia de Software · PUC Minas</strong><br>Desenvolvimento web e sistemas de gestão</p>
 
 <p align="center">
-<a href="#sobre-mim">Sobre</a> &nbsp;·&nbsp; <a href="#tecnologias-e-ferramentas">Tecnologias</a> &nbsp;·&nbsp; <a href="#projetos-acadêmicos">Projetos</a> &nbsp;·&nbsp; <a href="#estatísticas-do-github">Estatísticas</a> &nbsp;·&nbsp; <a href="#contato">Contato</a>
+<a href="#sobre-mim">Sobre</a> &nbsp;·&nbsp; <a href="#tecnologias-e-ambientes">Tecnologias</a> &nbsp;·&nbsp; <a href="#projetos-acadêmicos">Projetos</a> &nbsp;·&nbsp; <a href="#estatísticas-do-github">Estatísticas</a> &nbsp;·&nbsp; <a href="#contato">Contato</a>
 </p>
 
 <a name="sobre-mim"></a>
@@ -27,50 +27,9 @@ Minha formação conecta fundamentos de programação à construção de aplica�
 
 <sub>Replay visual com respostas predefinidas. O classificador é ilustrativo e não executa uma IA.</sub>
 
-<a name="tecnologias-e-ferramentas"></a>
-
-<img src="./assets/headers/tecnologias-e-ferramentas.svg" width="100%" alt="02. Tecnologias e ferramentas">
-
-Tecnologias presentes nos meus repositórios:
-
-**Linguagens e interface web**
-
-<p>
-<img src="assets/icons/cplusplus.svg" width="36" height="36" alt="C++" title="C++"> &nbsp;
-<img src="assets/icons/java.svg" width="36" height="36" alt="Java" title="Java"> &nbsp;
-<img src="assets/icons/php.svg" width="36" height="36" alt="PHP" title="PHP"> &nbsp;
-<img src="assets/icons/javascript.svg" width="36" height="36" alt="JavaScript" title="JavaScript"> &nbsp;
-<img src="assets/icons/html5.svg" width="36" height="36" alt="HTML5" title="HTML5"> &nbsp;
-<img src="assets/icons/css3.svg" width="36" height="36" alt="CSS3" title="CSS3">
-</p>
-
-**Ambiente, bibliotecas e ferramentas**
-
-<p>
-<img src="assets/icons/spring.svg" width="36" height="36" alt="Spring" title="Spring Boot"> &nbsp;
-<img src="assets/icons/react.svg" width="36" height="36" alt="React" title="React"> &nbsp;
-<img src="assets/icons/nodejs.svg" width="36" height="36" alt="Node.js" title="Node.js"> &nbsp;
-<img src="assets/icons/express.svg" width="36" height="36" alt="Express" title="Express"> &nbsp;
-<img src="assets/icons/leaflet.svg" width="36" height="36" alt="Leaflet" title="Leaflet"> &nbsp;
-<img src="assets/icons/cmake.svg" width="36" height="36" alt="CMake" title="CMake"> &nbsp;
-<img src="assets/icons/git.svg" width="36" height="36" alt="Git" title="Git">
-</p>
-
-**Dados e infraestrutura**
-
-<p>
-<img src="assets/icons/postgresql.svg" width="36" height="36" alt="PostgreSQL" title="PostgreSQL"> &nbsp;
-<img src="assets/icons/mysql.svg" width="36" height="36" alt="MySQL" title="MySQL"> &nbsp;
-<img src="assets/icons/redis.svg" width="36" height="36" alt="Redis" title="Redis"> &nbsp;
-<img src="assets/icons/rabbitmq.svg" width="36" height="36" alt="RabbitMQ" title="RabbitMQ"> &nbsp;
-<img src="assets/icons/docker.svg" width="36" height="36" alt="Docker" title="Docker">
-</p>
-
-**Dados:** MySQL no Portal Prefeitura; PostgreSQL no FrameTech; JSON e json-server no InfraSports; arquivos binários no Hotel Descanso Garantido.
-
 <a name="tecnologias-e-ambientes"></a>
 
-<img src="./assets/headers/tecnologias-e-ambientes.svg" width="100%" alt="02.1. Tecnologias e ambientes">
+<img src="./assets/headers/tecnologias-e-ambientes.svg" width="100%" alt="02. Tecnologias e ambientes">
 
 <p align="center">
   <img src="./assets/metrics/technology-environments.svg" width="100%" alt="Stack de Gabriel organizada em Backend, Frontend, Dados e Infraestrutura.">
@@ -78,7 +37,7 @@ Tecnologias presentes nos meus repositórios:
 
 <a name="mapa-da-minha-stack"></a>
 
-<img src="./assets/headers/mapa-da-minha-stack.svg" width="100%" alt="02.2. Mapa da minha stack">
+<img src="./assets/headers/mapa-da-minha-stack.svg" width="100%" alt="02.1. Mapa da minha stack">
 
 ```mermaid
 mindmap

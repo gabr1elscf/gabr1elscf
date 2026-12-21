@@ -5,9 +5,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 HEADINGS = [
     ('sobre-mim', '01', 'sobre_mim', 'Sobre mim'),
-    ('tecnologias-e-ferramentas', '02', 'tecnologias_e_ferramentas', 'Tecnologias e ferramentas'),
-    ('tecnologias-e-ambientes', '02.1', 'tecnologias_e_ambientes', 'Tecnologias e ambientes'),
-    ('mapa-da-minha-stack', '02.2', 'mapa_da_minha_stack', 'Mapa da minha stack'),
+    ('tecnologias-e-ambientes', '02', 'tecnologias_e_ambientes', 'Tecnologias e ambientes'),
+    ('mapa-da-minha-stack', '02.1', 'mapa_da_minha_stack', 'Mapa da minha stack'),
     ('projetos-academicos', '03', 'projetos_academicos', 'Projetos acadêmicos'),
     ('desenvolvimento-em-terminal', '04', 'desenvolvimento_em_terminal', 'Desenvolvimento em terminal'),
     ('estatisticas-do-github', '05', 'estatisticas_do_github', 'Estatísticas do GitHub'),
