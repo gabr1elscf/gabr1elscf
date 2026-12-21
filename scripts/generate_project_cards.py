@@ -30,20 +30,31 @@ PROJECTS = [
 
 def generate(slug, title, color, lines, technologies, link_label):
     logo = b64encode((ROOT / 'assets/projects' / f'{slug}.png').read_bytes()).decode('ascii')
-    is_hotel = slug == 'hotel-descanso-garantido'
-    logo_box = 'x="309" y="12" width="92" height="48"' if is_hotel else 'x="347" y="17" width="54" height="45"'
+    is_portal = slug == 'portal-prefeitura'
+    logo_box = 'x="347" y="10" width="54" height="54"' if is_portal else 'x="309" y="12" width="92" height="48"'
+    logo_clip = ' clip-path="url(#portal-logo)"' if is_portal else ''
+    framed_logos = {
+        'frametech': ('220 260 1080 420', 1536, 1024),
+        'infrasports': ('100 390 1020 480', 1254, 1254),
+    }
+    if slug in framed_logos:
+        viewbox, source_width, source_height = framed_logos[slug]
+        logo_element = (f'<svg {logo_box} viewBox="{viewbox}" preserveAspectRatio="xMidYMid meet" overflow="hidden">'
+                        f'<image width="{source_width}" height="{source_height}" href="data:image/png;base64,{logo}"/></svg>')
+    else:
+        logo_element = f'<image {logo_box}{logo_clip} preserveAspectRatio="xMidYMid meet" href="data:image/png;base64,{logo}"/>'
     result = [
         '<svg xmlns="http://www.w3.org/2000/svg" width="420" height="204" viewBox="0 0 420 204" role="img" aria-labelledby="title desc">',
         f'<title id="title">{escape(title)} - projeto em equipe</title>',
         f'<desc id="desc">{escape(" ".join(lines))} Tecnologias: {escape(", ".join(technologies))}.</desc>',
         '<defs><clipPath id="card"><rect width="420" height="204" rx="14"/></clipPath></defs>',
+        '<defs><clipPath id="portal-logo"><rect x="347" y="10" width="54" height="54" rx="13.5"/></clipPath></defs>' if is_portal else '',
         '<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}.bg{fill:#0d1117;stroke:#30363d}.title{fill:#f0f6fc}.body{fill:#b6c2cf}.chip{fill:#1c2330}.tag{fill:#d0d9e3}@media(prefers-color-scheme:light){.bg{fill:#fff;stroke:#d0d7de}.title{fill:#1f2328}.body{fill:#4e5d6c}.chip{fill:#eef1f5}.tag{fill:#334155}}</style>',
         '<rect class="bg" x=".5" y=".5" width="419" height="203" rx="14"/>',
         f'<g clip-path="url(#card)"><rect width="6" height="204" fill="{color}"/></g>',
         f'<text class="title" x="24" y="34" font-size="18" font-weight="700">{escape(title)}</text>',
         f'<text x="24" y="56" fill="{color}" font-size="11" font-weight="600" letter-spacing=".5">PROJETO ACADÊMICO / EM EQUIPE</text>',
-        '' if is_hotel else '<rect x="343" y="13" width="62" height="53" rx="8" fill="#f5f8fb" stroke="#d8e3ed"/>',
-        f'<image {logo_box} preserveAspectRatio="xMidYMid meet" href="data:image/png;base64,{logo}"/>',
+        logo_element,
     ]
     for i, line in enumerate(lines):
         result.append(f'<text class="body" x="24" y="{91+i*19}" font-size="13">{escape(line)}</text>')
