@@ -1,12 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="264" height="84" viewBox="0 0 264 84" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="264" height="64" viewBox="0 0 264 64" role="img" aria-labelledby="title desc">
   <title id="title">LinkedIn</title>
   <desc id="desc">Perfil profissional</desc>
-  <rect x=".5" y=".5" width="263" height="83" rx="12" fill="#0c1b2b" stroke="#24455d"/>
-  <path d="M17 1H247" stroke="#1BA9FF" stroke-width="2" opacity=".75"/>
-  <image x="18" y="17" width="25" height="25" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cGF0aCBmaWxsPSIjMDA3NmIyIiBkPSJNMTE2IDNIMTJhOC45MSA4LjkxIDAgMDAtOSA4Ljh2MTA0LjQyYTguOTEgOC45MSAwIDAwOSA4Ljc4aDEwNGE4LjkzIDguOTMgMCAwMDktOC44MVYxMS43N0E4LjkzIDguOTMgMCAwMDExNiAzeiIvPjxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik0yMS4wNiA0OC43M2gxOC4xMVYxMDdIMjEuMDZ6bTkuMDYtMjlhMTAuNSAxMC41IDAgMTEtMTAuNSAxMC40OSAxMC41IDEwLjUgMCAwMTEwLjUtMTAuNDlNNTAuNTMgNDguNzNoMTcuMzZ2OGguMjRjMi40Mi00LjU4IDguMzItOS40MSAxNy4xMy05LjQxQzEwMy42IDQ3LjI4IDEwNyA1OS4zNSAxMDcgNzV2MzJIODguODlWNzguNjVjMC02Ljc1LS4xMi0xNS40NC05LjQxLTE1LjQ0cy0xMC44NyA3LjM2LTEwLjg3IDE1VjEwN0g1MC41M3oiLz48L3N2Zz4="/>
+  <rect x=".5" y=".5" width="263" height="63" rx="9" fill="#101820" stroke="#233646"/>
+  <image x="16" y="21" width="22" height="22" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48cGF0aCBmaWxsPSIjMDA3NmIyIiBkPSJNMTE2IDNIMTJhOC45MSA4LjkxIDAgMDAtOSA4Ljh2MTA0LjQyYTguOTEgOC45MSAwIDAwOSA4Ljc4aDEwNGE4LjkzIDguOTMgMCAwMDktOC44MVYxMS43N0E4LjkzIDguOTMgMCAwMDExNiAzeiIvPjxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik0yMS4wNiA0OC43M2gxOC4xMVYxMDdIMjEuMDZ6bTkuMDYtMjlhMTAuNSAxMC41IDAgMTEtMTAuNSAxMC40OSAxMC41IDEwLjUgMCAwMTEwLjUtMTAuNDlNNTAuNTMgNDguNzNoMTcuMzZ2OGguMjRjMi40Mi00LjU4IDguMzItOS40MSAxNy4xMy05LjQxQzEwMy42IDQ3LjI4IDEwNyA1OS4zNSAxMDcgNzV2MzJIODguODlWNzguNjVjMC02Ljc1LS4xMi0xNS40NC05LjQxLTE1LjQ0cy0xMC44NyA3LjM2LTEwLjg3IDE1VjEwN0g1MC41M3oiLz48L3N2Zz4="/>
   <g font-family="'Segoe UI',Arial,sans-serif">
-    <text x="54" y="35" fill="#edf6ff" font-size="17" font-weight="600">LinkedIn</text>
-    <text x="244" y="34" fill="#1BA9FF" font-size="17" text-anchor="end">&#8599;</text>
-    <text x="18" y="65" fill="#aec5d8" font-size="12.5">Perfil profissional</text>
+    <text x="50" y="26" fill="#edf6ff" font-size="14" font-weight="600">LinkedIn</text>
+    <text x="244" y="27" fill="#1BA9FF" font-size="17" text-anchor="end">&#8599;</text>
+    <text x="50" y="46" fill="#aec5d8" font-size="10.5">Perfil profissional</text>
   </g>
 </svg>
