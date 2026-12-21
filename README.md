@@ -128,26 +128,6 @@ mindmap
 
 As métricas refletem os repositórios públicos e a quantidade de código identificada pela API do GitHub; não representam nível de domínio das linguagens. A data da coleta aparece no painel.
 
-<a name="calendário-isométrico"></a>
-
-<img src="./assets/headers/calendario-isometrico.svg" width="100%" alt="05.1. Calendário isométrico">
-
-<p align="center">
-  <img src="./assets/metrics/isometric-calendar.svg" width="100%" alt="Calendário isométrico das minhas contribuições reais dos últimos 12 meses.">
-</p>
-
-<a name="git-skyline"></a>
-
-<img src="./assets/headers/git-skyline.svg" width="100%" alt="05.2. Git Skyline">
-
-<p align="center">
-  <img src="./assets/metrics/github-skyline.svg" width="100%" alt="Vista 3D das minhas contribuições reais no ano corrente, inspirada no GitHub Skyline.">
-</p>
-
-<sub>Visualizações locais com dados disponibilizados pelo GitHub. A altura representa o total diário de contribuições. Atualização diária às 03h37 de Brasília. [Dados e metodologia](assets/metrics/README.md).</sub>
-
-**Histórico de contribuições:** [acompanhe minha atividade no GitHub](https://github.com/gabr1elscf?tab=overview).
-
 <p align="center">
   <a href="#inicio" title="Voltar ao inicio"><img src="./assets/divider.svg" width="100%" alt="Voltar ao inicio"></a>
 </p>
@@ -174,6 +154,18 @@ As métricas refletem os repositórios públicos e a quantidade de código ident
 <a name="minhas-contribuições"></a>
 
 <img src="./assets/headers/minhas-contribuicoes.svg" width="100%" alt="07. Minhas contribuições">
+
+<p align="center">
+  <img src="./assets/metrics/isometric-calendar.svg" width="100%" alt="Calendário isométrico das minhas contribuições reais dos últimos 12 meses.">
+</p>
+
+<p align="center">
+  <img src="./assets/metrics/github-skyline.svg" width="100%" alt="Vista 3D das minhas contribuições reais no ano corrente, inspirada no GitHub Skyline.">
+</p>
+
+<sub>Visualizações locais com dados disponibilizados pelo GitHub. A altura representa o total diário de contribuições. Atualização diária às 03h37 de Brasília. [Dados e metodologia](assets/metrics/README.md).</sub>
+
+**Histórico de contribuições:** [acompanhe minha atividade no GitHub](https://github.com/gabr1elscf?tab=overview).
 
 <p align="center">
   <picture>

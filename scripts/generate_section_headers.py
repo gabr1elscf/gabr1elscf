@@ -10,8 +10,6 @@ HEADINGS = [
     ('projetos-academicos', '03', 'projetos_academicos', 'Projetos acadêmicos'),
     ('desenvolvimento-em-terminal', '04', 'desenvolvimento_em_terminal', 'Desenvolvimento em terminal'),
     ('estatisticas-do-github', '05', 'estatisticas_do_github', 'Estatísticas do GitHub'),
-    ('calendario-isometrico', '05.1', 'calendario_isometrico', 'Calendário isométrico'),
-    ('git-skyline', '05.2', 'git_skyline', 'Git Skyline'),
     ('contato', '06', 'contato', 'Contato'),
     ('minhas-contribuicoes', '07', 'minhas_contribuicoes', 'Minhas contribuições'),
 ]
