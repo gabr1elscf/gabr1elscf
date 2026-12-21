@@ -11,7 +11,9 @@
 <a href="#sobre-mim">Sobre</a> &nbsp;·&nbsp; <a href="#tecnologias-e-ferramentas">Tecnologias</a> &nbsp;·&nbsp; <a href="#projetos-acadêmicos">Projetos</a> &nbsp;·&nbsp; <a href="#estatísticas-do-github">Estatísticas</a> &nbsp;·&nbsp; <a href="#contato">Contato</a>
 </p>
 
-## Sobre mim
+<a name="sobre-mim"></a>
+
+<img src="./assets/headers/sobre-mim.svg" width="100%" alt="01. Sobre mim">
 
 Sou **Gabriel de Sousa Carvalho Ferreira**, estudante de **Engenharia de Software na PUC Minas, em Belo Horizonte**. Meu foco é **Desenvolvimento Backend e Full-Stack**, com Java 21, Spring Boot, PostgreSQL, Redis, RabbitMQ, Docker, PHP/Laravel 11 e React.
 
@@ -25,7 +27,9 @@ Minha formação conecta fundamentos de programação à construção de aplica�
 
 <sub>Replay visual com respostas predefinidas. O classificador é ilustrativo e não executa uma IA.</sub>
 
-## Tecnologias e ferramentas
+<a name="tecnologias-e-ferramentas"></a>
+
+<img src="./assets/headers/tecnologias-e-ferramentas.svg" width="100%" alt="02. Tecnologias e ferramentas">
 
 Tecnologias presentes nos meus repositórios:
 
@@ -64,13 +68,17 @@ Tecnologias presentes nos meus repositórios:
 
 **Dados:** MySQL no Portal Prefeitura; PostgreSQL no FrameTech; JSON e json-server no InfraSports; arquivos binários no Hotel Descanso Garantido.
 
-### Tecnologias e ambientes
+<a name="tecnologias-e-ambientes"></a>
+
+<img src="./assets/headers/tecnologias-e-ambientes.svg" width="100%" alt="02.1. Tecnologias e ambientes">
 
 <p align="center">
   <img src="./assets/metrics/technology-environments.svg" width="100%" alt="Stack de Gabriel organizada em Backend, Frontend, Dados e Infraestrutura.">
 </p>
 
-### Mapa da minha stack
+<a name="mapa-da-minha-stack"></a>
+
+<img src="./assets/headers/mapa-da-minha-stack.svg" width="100%" alt="02.2. Mapa da minha stack">
 
 ```mermaid
 mindmap
@@ -101,7 +109,9 @@ mindmap
       CMake
 ```
 
-## Projetos acadêmicos
+<a name="projetos-acadêmicos"></a>
+
+<img src="./assets/headers/projetos-academicos.svg" width="100%" alt="03. Projetos acadêmicos">
 
 <p align="center">
   <a href="https://github.com/ICEI-PUC-Minas-PMGES-TI/pmg-es-2026-2-ti3-9577100-algoritmos-e-dados"><img src="assets/projects/cards/portal-prefeitura.svg" width="400" alt="Portal Prefeitura - projeto em equipe"></a>
@@ -114,7 +124,9 @@ mindmap
 
 [Explorar todos os repositórios →](https://github.com/gabr1elscf?tab=repositories)
 
-## Desenvolvimento em terminal
+<a name="desenvolvimento-em-terminal"></a>
+
+<img src="./assets/headers/desenvolvimento-em-terminal.svg" width="100%" alt="04. Desenvolvimento em terminal">
 
 <p align="center">
   <img src="./img/agent-loop.svg" width="100%" alt="Logs simulados de build, testes, containers e integração contínua dos projetos acadêmicos.">
@@ -122,7 +134,9 @@ mindmap
 
 <sub>Demonstração visual do fluxo de desenvolvimento. Os logs são simulados e não representam resultados de testes, deploys ou status reais do GitHub Actions.</sub>
 
-## Estatísticas do GitHub
+<a name="estatísticas-do-github"></a>
+
+<img src="./assets/headers/estatisticas-do-github.svg" width="100%" alt="05. Estatísticas do GitHub">
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/github-metrics-mobile.svg">
@@ -133,13 +147,17 @@ mindmap
 
 As métricas refletem os repositórios públicos e a quantidade de código identificada pela API do GitHub; não representam nível de domínio das linguagens. A data da coleta aparece no painel.
 
-### Calendário isométrico
+<a name="calendário-isométrico"></a>
+
+<img src="./assets/headers/calendario-isometrico.svg" width="100%" alt="05.1. Calendário isométrico">
 
 <p align="center">
   <img src="./assets/metrics/isometric-calendar.svg" width="100%" alt="Calendário isométrico das minhas contribuições reais dos últimos 12 meses.">
 </p>
 
-### Git Skyline
+<a name="git-skyline"></a>
+
+<img src="./assets/headers/git-skyline.svg" width="100%" alt="05.2. Git Skyline">
 
 <p align="center">
   <img src="./assets/metrics/github-skyline.svg" width="100%" alt="Vista 3D das minhas contribuições reais no ano corrente, inspirada no GitHub Skyline.">
@@ -149,7 +167,9 @@ As métricas refletem os repositórios públicos e a quantidade de código ident
 
 **Histórico de contribuições:** [acompanhe minha atividade no GitHub](https://github.com/gabr1elscf?tab=overview).
 
-## Contato
+<a name="contato"></a>
+
+<img src="./assets/headers/contato.svg" width="100%" alt="06. Contato">
 
 <p>
 <a href="https://www.linkedin.com/in/gabriel-de-sousa-b3629335b/">LinkedIn</a> &nbsp;·&nbsp;
@@ -161,7 +181,9 @@ As métricas refletem os repositórios públicos e a quantidade de código ident
 
 <p align="center"><sub>Aprendizado, prática e desenvolvimento de software.</sub></p>
 
-<h2 align="center">Minhas contribuições</h2>
+<a name="minhas-contribuições"></a>
+
+<img src="./assets/headers/minhas-contribuicoes.svg" width="100%" alt="07. Minhas contribuições">
 
 <p align="center">
   <picture>
