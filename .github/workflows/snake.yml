@@ -1,0 +1,64 @@
+name: Atualizar cobrinha de contribuições
+
+on:
+  schedule:
+    # 06:17 UTC = 03:17 em Brasília.
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/snake.yml
+
+permissions: {}
+
+concurrency:
+  group: contribution-snake
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    name: Gerar e publicar SVGs
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - name: Gerar animações com o histórico real do proprietário
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          outputs: |
+            dist/assets/snake/github-contribution-snake-light.svg?palette=github-light&color_snake=#00FF66&color_dots=#e8f0f6,#168cff,#00b8d9,#00d9b3,#00FF66
+            dist/assets/snake/github-contribution-snake-dark.svg?palette=github-dark&color_snake=#00FF66&color_dots=#102235,#005f99,#008db8,#00c8c8,#00FF66
+
+      - name: Verificar integridade e cor dos SVGs
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import xml.etree.ElementTree as ET
+
+          for theme in ("light", "dark"):
+              path = Path(f"dist/assets/snake/github-contribution-snake-{theme}.svg")
+              root = ET.parse(path).getroot()
+              assert root.tag == "{http://www.w3.org/2000/svg}svg", path
+              text = path.read_text().lower()
+              assert "#00ff66" in text, f"Cor neon ausente: {path}"
+              assert "@keyframes" in text, f"Animação ausente: {path}"
+              assert root.get("viewBox"), f"viewBox ausente: {path}"
+              print(f"SVG válido: {path} ({path.stat().st_size} bytes)")
+          PY
+
+      - name: Publicar arquivos na branch output
+        uses: crazy-max/ghaction-github-pages@df5cc2bfa78282ded844b354faee141f06b41865 # v4
+        with:
+          target_branch: output
+          build_dir: dist
+          keep_history: true
+          allow_empty_commit: false
+          jekyll: false
+          commit_message: Atualizar animação das contribuições
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
