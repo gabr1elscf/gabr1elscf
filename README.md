@@ -1,5 +1,9 @@
 <img src="assets/banner.png" width="100%" alt="Banner de Gabriel, com elementos de desenvolvimento de software em azul, verde e ciano.">
 
+<p align="center">
+  <img src="assets/typing.svg" width="560" alt="Hi, I'm Gabriel! Welcome to my GitHub profile :)">
+</p>
+
 <h1 align="center">Gabriel de Sousa Carvalho Ferreira</h1>
 <p align="center"><strong>Engenharia de Software · PUC Minas</strong><br>Desenvolvimento web e sistemas de gestão</p>
 
