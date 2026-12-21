@@ -172,5 +172,5 @@ mindmap
 </p>
 
 <p align="center">
-  <img src="./assets/footer-signature.svg" width="100%" alt="Gabriel — Transformando ideias em software. Backend e Full-Stack. Engenharia de Software na PUC Minas.">
+  <img src="./assets/footer-signature.svg" width="100%" alt="Gabriel Sousa - assinatura animada em estilo glitch.">
 </p>
