@@ -1,3 +1,5 @@
+<a name="inicio"></a>
+
 <img src="assets/banner.png" width="100%" alt="Banner de Gabriel, com elementos de desenvolvimento de software em azul, verde e ciano.">
 
 <p align="center">
@@ -9,6 +11,10 @@
 
 <p align="center">
 <a href="#sobre-mim">Sobre</a> &nbsp;·&nbsp; <a href="#tecnologias-e-ambientes">Tecnologias</a> &nbsp;·&nbsp; <a href="#projetos-acadêmicos">Projetos</a> &nbsp;·&nbsp; <a href="#estatísticas-do-github">Estatísticas</a> &nbsp;·&nbsp; <a href="#contato">Contato</a>
+</p>
+
+<p align="center">
+  <a href="#inicio" title="Voltar ao inicio"><img src="./assets/divider.svg" width="100%" alt="Voltar ao inicio"></a>
 </p>
 
 <a name="sobre-mim"></a>
@@ -26,6 +32,10 @@ Minha formação conecta fundamentos de programação à construção de aplica�
 </p>
 
 <sub>Replay visual com respostas predefinidas. O classificador é ilustrativo e não executa uma IA.</sub>
+
+<p align="center">
+  <a href="#inicio" title="Voltar ao inicio"><img src="./assets/divider.svg" width="100%" alt="Voltar ao inicio"></a>
+</p>
 
 <a name="tecnologias-e-ambientes"></a>
 
@@ -68,6 +78,10 @@ mindmap
       CMake
 ```
 
+<p align="center">
+  <a href="#inicio" title="Voltar ao inicio"><img src="./assets/divider.svg" width="100%" alt="Voltar ao inicio"></a>
+</p>
+
 <a name="projetos-acadêmicos"></a>
 
 <img src="./assets/headers/projetos-academicos.svg" width="100%" alt="03. Projetos acadêmicos">
@@ -83,6 +97,10 @@ mindmap
 
 [Explorar todos os repositórios →](https://github.com/gabr1elscf?tab=repositories)
 
+<p align="center">
+  <a href="#inicio" title="Voltar ao inicio"><img src="./assets/divider.svg" width="100%" alt="Voltar ao inicio"></a>
+</p>
+
 <a name="desenvolvimento-em-terminal"></a>
 
 <img src="./assets/headers/desenvolvimento-em-terminal.svg" width="100%" alt="04. Desenvolvimento em terminal">
@@ -92,6 +110,10 @@ mindmap
 </p>
 
 <sub>Demonstração visual do fluxo de desenvolvimento. Os logs são simulados e não representam resultados de testes, deploys ou status reais do GitHub Actions.</sub>
+
+<p align="center">
+  <a href="#inicio" title="Voltar ao inicio"><img src="./assets/divider.svg" width="100%" alt="Voltar ao inicio"></a>
+</p>
 
 <a name="estatísticas-do-github"></a>
 
@@ -126,6 +148,10 @@ As métricas refletem os repositórios públicos e a quantidade de código ident
 
 **Histórico de contribuições:** [acompanhe minha atividade no GitHub](https://github.com/gabr1elscf?tab=overview).
 
+<p align="center">
+  <a href="#inicio" title="Voltar ao inicio"><img src="./assets/divider.svg" width="100%" alt="Voltar ao inicio"></a>
+</p>
+
 <a name="contato"></a>
 
 <img src="./assets/headers/contato.svg" width="100%" alt="06. Contato">
@@ -136,9 +162,12 @@ As métricas refletem os repositórios públicos e a quantidade de código ident
 <a href="https://github.com/gabr1elscf">GitHub</a>
 </p>
 
----
 
 <p align="center"><sub>Aprendizado, prática e desenvolvimento de software.</sub></p>
+
+<p align="center">
+  <a href="#inicio" title="Voltar ao inicio"><img src="./assets/divider.svg" width="100%" alt="Voltar ao inicio"></a>
+</p>
 
 <a name="minhas-contribuições"></a>
 
@@ -153,6 +182,10 @@ As métricas refletem os repositórios públicos e a quantidade de código ident
 </p>
 
 <p align="center"><sub>Histórico disponibilizado pelo GitHub · atualização diária com <a href="https://github.com/Platane/snk">Platane/snk</a></sub></p>
+
+<p align="center">
+  <a href="#inicio" title="Voltar ao inicio"><img src="./assets/divider.svg" width="100%" alt="Voltar ao inicio"></a>
+</p>
 
 <p align="center">
   <img src="./assets/footer-signature.svg" width="100%" alt="Gabriel — Transformando ideias em software. Backend e Full-Stack. Engenharia de Software na PUC Minas.">
