@@ -1,20 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 473" role="img" aria-labelledby="title desc">
-<title id="title">GitHub público · gabr1elscf</title>
-<desc id="desc">4 repositórios públicos, 3 projetos próprios e 0 estrelas. Linguagens por bytes de código. Coleta: 21/12/2026 01:38 UTC.</desc>
-<rect x="1" y="1" width="758" height="471" rx="14" fill="#071321" stroke="#174764"/>
-<path d="M24 1h210" stroke="#39ff14" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 411" role="img" aria-labelledby="title desc">
+<title id="title">Linguagens em foco - Gabriel</title>
+<desc id="desc">Distribuição por bytes de código público, sem forks. Coleta: 21/12/2026 15:38 UTC.</desc>
+<rect x=".5" y=".5" width="759" height="410" rx="18" fill="#0B1119" stroke="#233646"/>
 <g font-family="Segoe UI,Arial,sans-serif">
-<text x="28" y="37" fill="#00d9ef" font-size="18" font-weight="600">GITHUB / VISÃO PÚBLICA</text>
-<text x="28" y="84" fill="#f0f6fc" font-size="30" font-weight="700">4</text><text x="28" y="108" fill="#a8bfd3" font-size="14">Repositórios</text>
-<text x="280" y="84" fill="#f0f6fc" font-size="30" font-weight="700">3</text><text x="280" y="108" fill="#a8bfd3" font-size="14">Projetos próprios</text>
-<text x="532" y="84" fill="#f0f6fc" font-size="30" font-weight="700">0</text><text x="532" y="108" fill="#a8bfd3" font-size="14">Estrelas recebidas</text>
-<text x="28" y="149" fill="#f0f6fc" font-size="16">Linguagens · distribuição por bytes</text>
-<text x="28" y="178" fill="#c4d7e7" font-size="14">Java</text><rect x="170" y="167" width="480" height="8" rx="4" fill="#142a3f"/><rect x="170" y="167" width="182.14" height="8" rx="4" fill="#00d9ef"/><text x="730" y="178" text-anchor="end" fill="#00d9ef" font-size="14">37.9%</text>
-<text x="28" y="214" fill="#c4d7e7" font-size="14">JavaScript</text><rect x="170" y="203" width="480" height="8" rx="4" fill="#142a3f"/><rect x="170" y="203" width="140.83" height="8" rx="4" fill="#39ff14"/><text x="730" y="214" text-anchor="end" fill="#39ff14" font-size="14">29.3%</text>
-<text x="28" y="250" fill="#c4d7e7" font-size="14">HTML</text><rect x="170" y="239" width="480" height="8" rx="4" fill="#142a3f"/><rect x="170" y="239" width="61.65" height="8" rx="4" fill="#168cff"/><text x="730" y="250" text-anchor="end" fill="#168cff" font-size="14">12.8%</text>
-<text x="28" y="286" fill="#c4d7e7" font-size="14">CSS</text><rect x="170" y="275" width="480" height="8" rx="4" fill="#142a3f"/><rect x="170" y="275" width="47.45" height="8" rx="4" fill="#a6c8ff"/><text x="730" y="286" text-anchor="end" fill="#a6c8ff" font-size="14">9.9%</text>
-<text x="28" y="322" fill="#c4d7e7" font-size="14">C++</text><rect x="170" y="311" width="480" height="8" rx="4" fill="#142a3f"/><rect x="170" y="311" width="38.84" height="8" rx="4" fill="#68ded1"/><text x="730" y="322" text-anchor="end" fill="#68ded1" font-size="14">8.1%</text>
-<text x="28" y="358" fill="#c4d7e7" font-size="14">Python</text><rect x="170" y="347" width="480" height="8" rx="4" fill="#142a3f"/><rect x="170" y="347" width="6.38" height="8" rx="4" fill="#b0c4de"/><text x="730" y="358" text-anchor="end" fill="#b0c4de" font-size="14">1.3%</text>
-<text x="28" y="394" fill="#c4d7e7" font-size="14">PowerShell</text><rect x="170" y="383" width="480" height="8" rx="4" fill="#142a3f"/><rect x="170" y="383" width="2.02" height="8" rx="4" fill="#7899bd"/><text x="730" y="394" text-anchor="end" fill="#7899bd" font-size="14">0.4%</text>
-<text x="28" y="430" fill="#c4d7e7" font-size="14">CMake</text><rect x="170" y="419" width="480" height="8" rx="4" fill="#142a3f"/><rect x="170" y="419" width="0.70" height="8" rx="4" fill="#00d9ef"/><text x="730" y="430" text-anchor="end" fill="#00d9ef" font-size="14">0.1%</text>
-<text x="28" y="457" fill="#a8bfd3" font-size="12">API GitHub · 21/12/2026 01:38 UTC</text></g></svg>
+<text x="24" y="35" fill="#00FF66" font-family="monospace" font-size="11" letter-spacing="2">CODE / INSIGHTS</text>
+<text x="24" y="66" fill="#E5F1FA" font-size="24" font-weight="600">Linguagens em foco</text>
+<circle cx="158" cy="218" r="94" fill="none" stroke="#172735" stroke-width="17"/>
+<circle cx="158" cy="218" r="94" fill="none" stroke="#00D9EF" stroke-width="17" stroke-dasharray="212.2620 590.6194" stroke-dashoffset="0.0000" transform="rotate(-90 158 218)"/>
+<circle cx="158" cy="218" r="94" fill="none" stroke="#00FF66" stroke-width="17" stroke-dasharray="163.6626 590.6194" stroke-dashoffset="-214.2620" transform="rotate(-90 158 218)"/>
+<circle cx="158" cy="218" r="94" fill="none" stroke="#1BA9FF" stroke-width="17" stroke-dasharray="70.5208 590.6194" stroke-dashoffset="-379.9246" transform="rotate(-90 158 218)"/>
+<circle cx="158" cy="218" r="94" fill="none" stroke="#A6C8FF" stroke-width="17" stroke-dasharray="53.8139 590.6194" stroke-dashoffset="-452.4454" transform="rotate(-90 158 218)"/>
+<circle cx="158" cy="218" r="94" fill="none" stroke="#68DED1" stroke-width="17" stroke-dasharray="43.6895 590.6194" stroke-dashoffset="-508.2593" transform="rotate(-90 158 218)"/>
+<circle cx="158" cy="218" r="94" fill="none" stroke="#B0C4DE" stroke-width="17" stroke-dasharray="31.4698 590.6194" stroke-dashoffset="-553.9488" transform="rotate(-90 158 218)"/>
+<circle cx="158" cy="218" r="94" fill="none" stroke="#7899BD" stroke-width="17" stroke-dasharray="0.3745 590.6194" stroke-dashoffset="-587.4186" transform="rotate(-90 158 218)"/>
+<circle cx="158" cy="218" r="94" fill="none" stroke="#427C9B" stroke-width="17" stroke-dasharray="0.0000 590.6194" stroke-dashoffset="-589.7931" transform="rotate(-90 158 218)"/>
+<text x="158" y="222" text-anchor="middle" fill="#00FF66" font-family="monospace" font-size="32">&lt;/&gt;</text>
+<text x="158" y="247" text-anchor="middle" fill="#93ABBD" font-size="12">código público</text>
+<rect x="316" y="100" width="198" height="54" rx="9" fill="#101E2A"/>
+<circle cx="330" cy="118" r="3" fill="#00D9EF"/>
+<text x="341" y="122" fill="#D3E3EF" font-size="12">Java</text>
+<text x="502" y="143" text-anchor="end" fill="#00D9EF" font-family="monospace" font-size="16" font-weight="600">36.3%</text>
+<rect x="526" y="100" width="198" height="54" rx="9" fill="#101E2A"/>
+<circle cx="540" cy="118" r="3" fill="#00FF66"/>
+<text x="551" y="122" fill="#D3E3EF" font-size="12">JavaScript</text>
+<text x="712" y="143" text-anchor="end" fill="#00FF66" font-family="monospace" font-size="16" font-weight="600">28.0%</text>
+<rect x="316" y="166" width="198" height="54" rx="9" fill="#101E2A"/>
+<circle cx="330" cy="184" r="3" fill="#1BA9FF"/>
+<text x="341" y="188" fill="#D3E3EF" font-size="12">HTML</text>
+<text x="502" y="209" text-anchor="end" fill="#1BA9FF" font-family="monospace" font-size="16" font-weight="600">12.3%</text>
+<rect x="526" y="166" width="198" height="54" rx="9" fill="#101E2A"/>
+<circle cx="540" cy="184" r="3" fill="#A6C8FF"/>
+<text x="551" y="188" fill="#D3E3EF" font-size="12">CSS</text>
+<text x="712" y="209" text-anchor="end" fill="#A6C8FF" font-family="monospace" font-size="16" font-weight="600">9.5%</text>
+<rect x="316" y="232" width="198" height="54" rx="9" fill="#101E2A"/>
+<circle cx="330" cy="250" r="3" fill="#68DED1"/>
+<text x="341" y="254" fill="#D3E3EF" font-size="12">C++</text>
+<text x="502" y="275" text-anchor="end" fill="#68DED1" font-family="monospace" font-size="16" font-weight="600">7.7%</text>
+<rect x="526" y="232" width="198" height="54" rx="9" fill="#101E2A"/>
+<circle cx="540" cy="250" r="3" fill="#B0C4DE"/>
+<text x="551" y="254" fill="#D3E3EF" font-size="12">Python</text>
+<text x="712" y="275" text-anchor="end" fill="#B0C4DE" font-family="monospace" font-size="16" font-weight="600">5.7%</text>
+<rect x="316" y="298" width="198" height="54" rx="9" fill="#101E2A"/>
+<circle cx="330" cy="316" r="3" fill="#7899BD"/>
+<text x="341" y="320" fill="#D3E3EF" font-size="12">PowerShell</text>
+<text x="502" y="341" text-anchor="end" fill="#7899BD" font-family="monospace" font-size="16" font-weight="600">0.4%</text>
+<rect x="526" y="298" width="198" height="54" rx="9" fill="#101E2A"/>
+<circle cx="540" cy="316" r="3" fill="#427C9B"/>
+<text x="551" y="320" fill="#D3E3EF" font-size="12">CMake</text>
+<text x="712" y="341" text-anchor="end" fill="#427C9B" font-family="monospace" font-size="16" font-weight="600">0.1%</text>
+<path d="M24 373H736" stroke="#20313F"/>
+<text x="24" y="394" fill="#93ABBD" font-size="10">Bytes de código · GitHub API · 21/12/2026 15:38 UTC</text>
+</g></svg>

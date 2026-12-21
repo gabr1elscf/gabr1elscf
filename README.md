@@ -117,7 +117,7 @@ mindmap
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/github-metrics-mobile.svg">
-  <img src="assets/github-metrics.svg" width="100%" alt="Resumo dos repositórios públicos e distribuição das linguagens por bytes. Valores e data da consulta disponíveis no relatório textual abaixo.">
+  <img src="assets/github-metrics.svg" width="100%" alt="Distribui&#231;&#227;o das linguagens no c&#243;digo p&#250;blico de Gabriel.">
 </picture>
 
 <p align="center">

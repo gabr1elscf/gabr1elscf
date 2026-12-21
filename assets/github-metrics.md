@@ -1,21 +1,17 @@
-# Métricas públicas de @gabr1elscf
+# Linguagens de @gabr1elscf
 
-Coleta: 21/12/2026 01:38 UTC.
-
-- Repositórios públicos: 4
-- Projetos próprios, excluindo o perfil e forks: 3
-- Estrelas dos repositórios próprios: 0
+Coleta: 21/12/2026 15:38 UTC.
 
 | Linguagem | Bytes | Percentual |
 | --- | ---: | ---: |
-| Java | 221702 | 37.95% |
-| JavaScript | 171415 | 29.34% |
-| HTML | 75039 | 12.84% |
-| CSS | 57752 | 9.88% |
-| C++ | 47276 | 8.09% |
-| Python | 7767 | 1.33% |
-| PowerShell | 2457 | 0.42% |
-| CMake | 855 | 0.15% |
+| Java | 221702 | 36.28% |
+| JavaScript | 171415 | 28.05% |
+| HTML | 75039 | 12.28% |
+| CSS | 57752 | 9.45% |
+| C++ | 47276 | 7.74% |
+| Python | 34632 | 5.67% |
+| PowerShell | 2457 | 0.40% |
+| CMake | 855 | 0.14% |
 
 ## Metodologia e atualização
 
