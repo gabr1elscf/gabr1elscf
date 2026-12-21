@@ -160,6 +160,8 @@ mindmap
   <a href="#inicio" title="Voltar ao inicio"><img src="./assets/divider.svg" width="100%" alt="Voltar ao inicio"></a>
 </p>
 
+<img width="480" height="360" alt="Teclando" src="https://github.com/user-attachments/assets/f3f33f0c-1233-45d4-bb7f-b0d12ed0dbbe" />
+
 <p align="center">
   <img src="./assets/footer-signature.svg" width="100%" alt="Gabriel — Transformando ideias em software. Backend e Full-Stack. Engenharia de Software na PUC Minas.">
 </p>
