@@ -31,8 +31,6 @@ Minha formação conecta fundamentos de programação à construção de aplica�
   <img src="./img/ask-replay.svg" width="100%" alt="Terminal animado com perguntas e respostas predefinidas sobre Gabriel, sua stack e seus projetos.">
 </p>
 
-<sub>Replay visual com respostas predefinidas. O classificador é ilustrativo e não executa uma IA.</sub>
-
 <p align="center">
   <a href="#inicio" title="Voltar ao inicio"><img src="./assets/divider.svg" width="100%" alt="Voltar ao inicio"></a>
 </p>
@@ -93,10 +91,6 @@ mindmap
   <a href="https://github.com/ICEI-PUC-Minas-PMGES-TI/pmg-es-2026-1-ti2-3740100-frametech"><img src="assets/projects/cards/frametech.svg" width="400" alt="FrameTech - projeto em equipe"></a>
 </p>
 
-<sub>Portal Prefeitura: repositório privado, com acesso restrito a pessoas autorizadas.</sub>
-
-[Explorar todos os repositórios →](https://github.com/gabr1elscf?tab=repositories)
-
 <p align="center">
   <a href="#inicio" title="Voltar ao inicio"><img src="./assets/divider.svg" width="100%" alt="Voltar ao inicio"></a>
 </p>
@@ -108,8 +102,6 @@ mindmap
 <p align="center">
   <img src="./img/agent-loop.svg" width="100%" alt="Logs simulados de build, testes, containers e integração contínua dos projetos acadêmicos.">
 </p>
-
-<sub>Demonstração visual do fluxo de desenvolvimento. Os logs são simulados e não representam resultados de testes, deploys ou status reais do GitHub Actions.</sub>
 
 <p align="center">
   <a href="#inicio" title="Voltar ao inicio"><img src="./assets/divider.svg" width="100%" alt="Voltar ao inicio"></a>
@@ -123,10 +115,6 @@ mindmap
   <source media="(max-width: 600px)" srcset="assets/github-metrics-mobile.svg">
   <img src="assets/github-metrics.svg" width="100%" alt="Resumo dos repositórios públicos e distribuição das linguagens por bytes. Valores e data da consulta disponíveis no relatório textual abaixo.">
 </picture>
-
-[Consultar os números e a metodologia](assets/github-metrics.md)
-
-As métricas refletem os repositórios públicos e a quantidade de código identificada pela API do GitHub; não representam nível de domínio das linguagens. A data da coleta aparece no painel.
 
 <p align="center">
   <a href="#inicio" title="Voltar ao inicio"><img src="./assets/divider.svg" width="100%" alt="Voltar ao inicio"></a>
@@ -144,9 +132,6 @@ As métricas refletem os repositórios públicos e a quantidade de código ident
   <a href="https://github.com/gabr1elscf" title="Ver perfil no GitHub"><img src="./assets/contact/github.svg" width="264" alt="GitHub: gabr1elscf"></a>
 </p>
 
-
-<p align="center"><sub>Aprendizado, prática e desenvolvimento de software.</sub></p>
-
 <p align="center">
   <a href="#inicio" title="Voltar ao inicio"><img src="./assets/divider.svg" width="100%" alt="Voltar ao inicio"></a>
 </p>
@@ -156,18 +141,6 @@ As métricas refletem os repositórios públicos e a quantidade de código ident
 <img src="./assets/headers/minhas-contribuicoes.svg" width="100%" alt="07. Minhas contribuições">
 
 <p align="center">
-  <img src="./assets/metrics/isometric-calendar.svg" width="100%" alt="Calendário isométrico das minhas contribuições reais dos últimos 12 meses.">
-</p>
-
-<p align="center">
-  <img src="./assets/metrics/github-skyline.svg" width="100%" alt="Vista 3D das minhas contribuições reais no ano corrente, inspirada no GitHub Skyline.">
-</p>
-
-<sub>Visualizações locais com dados disponibilizados pelo GitHub. A altura representa o total diário de contribuições. Atualização diária às 03h37 de Brasília. [Dados e metodologia](assets/metrics/README.md).</sub>
-
-**Histórico de contribuições:** [acompanhe minha atividade no GitHub](https://github.com/gabr1elscf?tab=overview).
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gabr1elscf/gabr1elscf/output/assets/snake/github-contribution-snake-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gabr1elscf/gabr1elscf/output/assets/snake/github-contribution-snake-light.svg">
@@ -175,7 +148,13 @@ As métricas refletem os repositórios públicos e a quantidade de código ident
   </picture>
 </p>
 
-<p align="center"><sub>Histórico disponibilizado pelo GitHub · atualização diária com <a href="https://github.com/Platane/snk">Platane/snk</a></sub></p>
+<p align="center">
+  <img src="./assets/metrics/isometric-calendar.svg" width="100%" alt="Calendário isométrico das minhas contribuições reais dos últimos 12 meses.">
+</p>
+
+<p align="center">
+  <img src="./assets/metrics/github-skyline.svg" width="100%" alt="Vista 3D das minhas contribuições reais no ano corrente, inspirada no GitHub Skyline.">
+</p>
 
 <p align="center">
   <a href="#inicio" title="Voltar ao inicio"><img src="./assets/divider.svg" width="100%" alt="Voltar ao inicio"></a>
