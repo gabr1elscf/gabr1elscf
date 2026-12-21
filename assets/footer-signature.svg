@@ -1,18 +1,18 @@
 <svg width="900" height="220" viewBox="0 0 900 220" xmlns="http://www.w3.org/2000/svg" role="img">
   <title>Gabriel Sousa</title>
-  <desc>Assinatura de Gabriel Sousa em estilo glitch, tons de magenta e ciano</desc>
+  <desc>Assinatura de Gabriel Sousa em estilo glitch, tons de azul neon, ciano e verde</desc>
 
   <style>@media(prefers-reduced-motion:reduce){.glitch{display:none}.name{opacity:1}}</style>
 
   <defs>
     <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#FF00F6" stop-opacity="0.15"/>
-      <stop offset="50%" stop-color="#FF00F6" stop-opacity="0.35"/>
-      <stop offset="100%" stop-color="#FF00F6" stop-opacity="0.15"/>
+      <stop offset="0%" stop-color="#1BA9FF" stop-opacity="0.15"/>
+      <stop offset="50%" stop-color="#1BA9FF" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#1BA9FF" stop-opacity="0.15"/>
     </linearGradient>
     <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
       <rect width="4" height="4" fill="none"/>
-      <line x1="0" y1="0" x2="4" y2="0" stroke="#FF00F6" stroke-opacity="0.06" stroke-width="1"/>
+      <line x1="0" y1="0" x2="4" y2="0" stroke="#1BA9FF" stroke-opacity="0.06" stroke-width="1"/>
     </pattern>
   </defs>
 
@@ -21,26 +21,26 @@
   <rect x="0" y="100" width="900" height="4" fill="url(#glow)"/>
 
   <text x="450" y="130" text-anchor="middle" font-family="'Courier New', monospace" font-weight="900"
-        font-size="88" letter-spacing="6" class="glitch" fill="#7A00A8" opacity="0.55">
+        font-size="88" letter-spacing="6" class="glitch" fill="#00FF66" opacity="0.55">
     <animate attributeName="x" values="450;444;450" dur="2.6s" repeatCount="indefinite"/>
     GABRIEL
   </text>
 
   <text x="450" y="130" text-anchor="middle" font-family="'Courier New', monospace" font-weight="900"
-        font-size="88" letter-spacing="6" class="glitch" fill="#00E5FF" opacity="0.35">
+        font-size="88" letter-spacing="6" class="glitch" fill="#00D9EF" opacity="0.35">
     <animate attributeName="x" values="450;456;450" dur="2.9s" repeatCount="indefinite"/>
     GABRIEL
   </text>
 
   <text x="450" y="130" text-anchor="middle" font-family="'Courier New', monospace" font-weight="900"
-        font-size="88" letter-spacing="6" fill="#FF00F6">
+        font-size="88" letter-spacing="6" fill="#1BA9FF">
     GABRIEL
   </text>
 
   <text x="450" y="165" text-anchor="middle" font-family="'Courier New', monospace" font-weight="700"
-        font-size="16" letter-spacing="8" fill="#FF00F6" opacity="0.8">
+        font-size="16" letter-spacing="8" fill="#00FF66" opacity="0.8">
     SOUSA
   </text>
 
-  <line x1="150" y1="185" x2="750" y2="185" stroke="#FF00F6" stroke-width="1" stroke-opacity="0.4"/>
+  <line x1="150" y1="185" x2="750" y2="185" stroke="#00D9EF" stroke-width="1" stroke-opacity="0.4"/>
 </svg>

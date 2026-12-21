@@ -5,13 +5,6 @@
 </p>
 
 <p align="center">
-  <img src="assets/typing.svg" width="560" alt="Hi, I'm Gabriel! Welcome to my GitHub profile :)">
-</p>
-
-<h1 align="center">Gabriel de Sousa Carvalho Ferreira</h1>
-<p align="center"><strong>Engenharia de Software · PUC Minas</strong><br>Desenvolvimento web e sistemas de gestão</p>
-
-<p align="center">
   <a href="#sobre-mim" title="Sobre"><img src="./assets/nav/sobre.svg" width="116" height="38" alt="Sobre"></a>
   <a href="#tecnologias-e-ambientes" title="Tecnologias"><img src="./assets/nav/tecnologias.svg" width="116" height="38" alt="Tecnologias"></a>
   <a href="#projetos-acadêmicos" title="Projetos"><img src="./assets/nav/projetos.svg" width="116" height="38" alt="Projetos"></a>
@@ -49,39 +42,6 @@ Minha formação conecta fundamentos de programação à construção de aplica�
   <img src="./assets/metrics/technology-environments.svg" width="100%" alt="Stack de Gabriel organizada em Backend, Frontend, Dados e Infraestrutura.">
 </p>
 
-<a name="mapa-da-minha-stack"></a>
-
-<img src="./assets/headers/mapa-da-minha-stack.svg" width="100%" alt="02.1. Mapa da minha stack">
-
-```mermaid
-mindmap
-  root((Gabriel.dev))
-    Backend
-      Java 21
-      Spring Boot
-      PHP
-      Laravel 11
-      Node.js
-      Express
-    Frontend
-      React
-      JavaScript
-      HTML
-      CSS
-    Dados
-      PostgreSQL
-      MySQL
-      Redis
-    Infraestrutura
-      Docker
-      RabbitMQ
-      Git
-      GitHub
-    Fundamentos
-      C++17
-      CMake
-```
-
 <p align="center">
   <a href="#inicio" title="Voltar ao inicio"><img src="./assets/divider.svg" width="100%" alt="Voltar ao inicio"></a>
 </p>
@@ -101,21 +61,9 @@ mindmap
   <a href="#inicio" title="Voltar ao inicio"><img src="./assets/divider.svg" width="100%" alt="Voltar ao inicio"></a>
 </p>
 
-<a name="desenvolvimento-em-terminal"></a>
-
-<img src="./assets/headers/desenvolvimento-em-terminal.svg" width="100%" alt="04. Desenvolvimento em terminal">
-
-<p align="center">
-  <img src="./img/agent-loop.svg" width="100%" alt="Logs simulados de build, testes, containers e integração contínua dos projetos acadêmicos.">
-</p>
-
-<p align="center">
-  <a href="#inicio" title="Voltar ao inicio"><img src="./assets/divider.svg" width="100%" alt="Voltar ao inicio"></a>
-</p>
-
 <a name="estatísticas-do-github"></a>
 
-<img src="./assets/headers/estatisticas-do-github.svg" width="100%" alt="05. Estatísticas do GitHub">
+<img src="./assets/headers/estatisticas-do-github.svg" width="100%" alt="04. Estatísticas do GitHub">
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/github-metrics-mobile.svg">
@@ -128,7 +76,7 @@ mindmap
 
 <a name="contato"></a>
 
-<img src="./assets/headers/contato.svg" width="100%" alt="06. Contato">
+<img src="./assets/headers/contato.svg" width="100%" alt="05. Contato">
 
 <p align="center">Vamos conversar sobre tecnologia e desenvolvimento de software.</p>
 
@@ -144,7 +92,7 @@ mindmap
 
 <a name="minhas-contribuições"></a>
 
-<img src="./assets/headers/minhas-contribuicoes.svg" width="100%" alt="07. Minhas contribuições">
+<img src="./assets/headers/minhas-contribuicoes.svg" width="100%" alt="06. Minhas contribuições">
 
 <p align="center">
   <picture>

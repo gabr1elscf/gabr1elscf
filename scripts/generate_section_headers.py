@@ -6,12 +6,10 @@ ROOT = Path(__file__).resolve().parents[1]
 HEADINGS = [
     ('sobre-mim', '01', 'sobre_mim', 'Sobre mim'),
     ('tecnologias-e-ambientes', '02', 'tecnologias_e_ambientes', 'Tecnologias e ambientes'),
-    ('mapa-da-minha-stack', '02.1', 'mapa_da_minha_stack', 'Mapa da minha stack'),
     ('projetos-academicos', '03', 'projetos_academicos', 'Projetos acadêmicos'),
-    ('desenvolvimento-em-terminal', '04', 'desenvolvimento_em_terminal', 'Desenvolvimento em terminal'),
-    ('estatisticas-do-github', '05', 'estatisticas_do_github', 'Estatísticas do GitHub'),
-    ('contato', '06', 'contato', 'Contato'),
-    ('minhas-contribuicoes', '07', 'minhas_contribuicoes', 'Minhas contribuições'),
+    ('estatisticas-do-github', '04', 'estatisticas_do_github', 'Estatísticas do GitHub'),
+    ('contato', '05', 'contato', 'Contato'),
+    ('minhas-contribuicoes', '06', 'minhas_contribuicoes', 'Minhas contribuições'),
 ]
 
 
