@@ -21,12 +21,10 @@ O ícone Leaflet vem de [Simple Icons 11.0.0](https://github.com/simple-icons/si
 
 O [banner](banner.png) foi fornecido pelo titular e armazenado sem edição, recorte ou recompressão. A identidade de conteúdo foi conferida por SHA-256 antes e depois da organização do arquivo. O README informa somente a largura para manter a proporção original.
 
-## Cobrinha de contribuições
+## Cobrinha decorativa
 
-O workflow [snake.yml](../.github/workflows/snake.yml) usa [Platane/snk](https://github.com/Platane/snk), identifica o usuário por `github.repository_owner` e consulta o histórico real disponibilizado pela API do GitHub. Não há dados de demonstração ou contribuições artificiais. A visibilidade de contribuições privadas depende das configurações do GitHub e do acesso do token automático.
+O arquivo [snake.svg](snake.svg) contém uma animação própria em SVG/SMIL, com cobrinha verde neon `#00FF66` e quadrados em tons de azul, incluindo `#1BA9FF`. O desenho é decorativo e não representa contribuições reais.
 
-Executa diariamente às 06:17 UTC (03:17 em Brasília), manualmente por **Actions → Atualizar cobrinha de contribuições → Run workflow**, e quando sua configuração é alterada em `main`. Agendamentos do GitHub podem sofrer atrasos e são desabilitados em repositórios públicos após 60 dias sem atividade.
+A cobrinha percorre o tabuleiro, os quadrados azuis desaparecem ao serem alcançados e reaparecem no fim do ciclo. O SVG inclui cores para temas claro e escuro e funciona como imagem local, sem scripts, APIs, tokens, fontes remotas ou GitHub Actions.
 
-Os SVGs são publicados em `assets/snake/` na branch dedicada `output`, com histórico preservado. O README usa URLs absolutas para essa branch, pois caminhos relativos apontariam para `main`. Não exige ativar GitHub Pages nem cadastrar um token pessoal: o job tem `contents: write` e usa `GITHUB_TOKEN`. As Actions estão fixadas por SHA.
-
-As versões clara e escura compartilham a cobrinha `#00FF66`, com tons de azul, ciano e verde nos quadrados. A seleção automática de tema usa `<picture>` e `prefers-color-scheme`.
+A versão anterior na branch `output` foi preservada como histórico, mas não é utilizada no README. O workflow anterior foi removido para interromper suas execuções agendadas.

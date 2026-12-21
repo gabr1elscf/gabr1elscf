@@ -78,7 +78,7 @@ Aplicação de terminal para gerenciar produtos e categorias, registrar entradas
 
 As métricas refletem os repositórios públicos e a quantidade de código identificada pela API do GitHub; não representam nível de domínio das linguagens. A data da coleta aparece no painel.
 
-**Histórico de contribuições:** [acompanhe minha atividade no GitHub](https://github.com/gabr1elscf?tab=overview) e a animação ao final deste perfil.
+**Histórico de contribuições:** [acompanhe minha atividade no GitHub](https://github.com/gabr1elscf?tab=overview).
 
 ## Contato
 
@@ -92,14 +92,10 @@ As métricas refletem os repositórios públicos e a quantidade de código ident
 
 <p align="center"><sub>Aprendizado, prática e desenvolvimento de software.</sub></p>
 
-<h2 align="center">Minhas contribuições</h2>
+<h2 align="center">Cobrinha</h2>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gabr1elscf/gabr1elscf/output/assets/snake/github-contribution-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gabr1elscf/gabr1elscf/output/assets/snake/github-contribution-snake-light.svg">
-    <img src="https://raw.githubusercontent.com/gabr1elscf/gabr1elscf/output/assets/snake/github-contribution-snake-light.svg" width="100%" alt="Cobrinha verde neon percorrendo meu histórico real de contribuições no GitHub.">
-  </picture>
+  <img src="assets/snake.svg" width="100%" alt="Animação decorativa de uma cobrinha verde neon comendo quadrados azuis.">
 </p>
 
-<p align="center"><sub>Histórico disponibilizado pelo GitHub · atualização diária com <a href="https://github.com/Platane/snk">Platane/snk</a></sub></p>
+<p align="center"><sub>Animação decorativa · SVG local</sub></p>
