@@ -82,7 +82,9 @@ Minha formação conecta fundamentos de programação à construção de aplica�
 
 <img src="./assets/headers/contato.svg" width="100%" alt="05. Contato">
 
-<p align="center">Vamos conversar sobre tecnologia e desenvolvimento de software.</p>
+<p align="center">
+  <a href="mailto:gabriel.scferreira@hotmail.com" title="Iniciar uma conversa por e-mail"><img src="./assets/contact/conversation.svg" width="560" alt="Vamos conversar sobre tecnologia? Clique para enviar um e-mail."></a>
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/gabriel-de-sousa-b3629335b/" title="Conectar no LinkedIn"><img src="./assets/contact/linkedin.svg" width="264" alt="LinkedIn de Gabriel de Sousa Carvalho Ferreira"></a>
