@@ -10,7 +10,11 @@
 <p align="center"><strong>Engenharia de Software · PUC Minas</strong><br>Desenvolvimento web e sistemas de gestão</p>
 
 <p align="center">
-<a href="#sobre-mim">Sobre</a> &nbsp;·&nbsp; <a href="#tecnologias-e-ambientes">Tecnologias</a> &nbsp;·&nbsp; <a href="#projetos-acadêmicos">Projetos</a> &nbsp;·&nbsp; <a href="#estatísticas-do-github">Estatísticas</a> &nbsp;·&nbsp; <a href="#contato">Contato</a>
+  <a href="#sobre-mim" title="Sobre"><img src="./assets/nav/sobre.svg" width="116" height="38" alt="Sobre"></a>
+  <a href="#tecnologias-e-ambientes" title="Tecnologias"><img src="./assets/nav/tecnologias.svg" width="116" height="38" alt="Tecnologias"></a>
+  <a href="#projetos-acadêmicos" title="Projetos"><img src="./assets/nav/projetos.svg" width="116" height="38" alt="Projetos"></a>
+  <a href="#estatísticas-do-github" title="Estatísticas"><img src="./assets/nav/estatisticas.svg" width="116" height="38" alt="Estatísticas"></a>
+  <a href="#contato" title="Contato"><img src="./assets/nav/contato.svg" width="116" height="38" alt="Contato"></a>
 </p>
 
 <p align="center">
