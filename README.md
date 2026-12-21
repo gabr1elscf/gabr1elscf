@@ -156,10 +156,12 @@ As métricas refletem os repositórios públicos e a quantidade de código ident
 
 <img src="./assets/headers/contato.svg" width="100%" alt="06. Contato">
 
-<p>
-<a href="https://www.linkedin.com/in/gabriel-de-sousa-b3629335b/">LinkedIn</a> &nbsp;·&nbsp;
-<a href="mailto:gabriel.scferreira@hotmail.com">gabriel.scferreira@hotmail.com</a> &nbsp;·&nbsp;
-<a href="https://github.com/gabr1elscf">GitHub</a>
+<p align="center">Vamos conversar sobre tecnologia e desenvolvimento de software.</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/gabriel-de-sousa-b3629335b/" title="Conectar no LinkedIn"><img src="./assets/contact/linkedin.svg" width="264" alt="LinkedIn de Gabriel de Sousa Carvalho Ferreira"></a>
+  <a href="mailto:gabriel.scferreira@hotmail.com" title="Enviar e-mail"><img src="./assets/contact/email.svg" width="264" alt="E-mail: gabriel.scferreira@hotmail.com"></a>
+  <a href="https://github.com/gabr1elscf" title="Ver perfil no GitHub"><img src="./assets/contact/github.svg" width="264" alt="GitHub: gabr1elscf"></a>
 </p>
 
 
