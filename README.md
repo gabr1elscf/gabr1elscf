@@ -98,7 +98,7 @@ Minha formação conecta fundamentos de programação à construção de aplica�
 
 <a name="minhas-contribuições"></a>
 
-<img src="./assets/headers/minhas-contribuicoes.svg" width="100%" alt="06. Minhas contribuições">
+<img src="./assets/headers/minhas-contribuicoes.svg" width="100%" alt="06. Contribuições">
 
 <p align="center">
   <picture>

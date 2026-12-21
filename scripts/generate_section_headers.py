@@ -9,7 +9,7 @@ HEADINGS = [
     ('projetos-academicos', '03', 'projetos_academicos', 'Projetos acadêmicos'),
     ('estatisticas-do-github', '04', 'estatisticas_do_github', 'Estatísticas do GitHub'),
     ('contato', '05', 'contato', 'Contato'),
-    ('minhas-contribuicoes', '06', 'minhas_contribuicoes', 'Minhas contribuições'),
+    ('minhas-contribuicoes', '06', 'contribuicoes', 'Contribuições'),
 ]
 
 
