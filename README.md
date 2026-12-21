@@ -64,6 +64,12 @@ Tecnologias presentes nos meus repositórios:
 
 **Dados:** MySQL no Portal Prefeitura; PostgreSQL no FrameTech; JSON e json-server no InfraSports; arquivos binários no Hotel Descanso Garantido.
 
+### Tecnologias e ambientes
+
+<p align="center">
+  <img src="./assets/metrics/technology-environments.svg" width="100%" alt="Stack de Gabriel organizada em Backend, Frontend, Dados e Infraestrutura.">
+</p>
+
 ### Mapa da minha stack
 
 ```mermaid
@@ -126,6 +132,20 @@ mindmap
 [Consultar os números e a metodologia](assets/github-metrics.md)
 
 As métricas refletem os repositórios públicos e a quantidade de código identificada pela API do GitHub; não representam nível de domínio das linguagens. A data da coleta aparece no painel.
+
+### Calendário isométrico
+
+<p align="center">
+  <img src="./assets/metrics/isometric-calendar.svg" width="100%" alt="Calendário isométrico das minhas contribuições reais dos últimos 12 meses.">
+</p>
+
+### Git Skyline
+
+<p align="center">
+  <img src="./assets/metrics/github-skyline.svg" width="100%" alt="Vista 3D das minhas contribuições reais no ano corrente, inspirada no GitHub Skyline.">
+</p>
+
+<sub>Visualizações locais com dados disponibilizados pelo GitHub. A altura representa o total diário de contribuições. Atualização diária às 03h37 de Brasília. [Dados e metodologia](assets/metrics/README.md).</sub>
 
 **Histórico de contribuições:** [acompanhe minha atividade no GitHub](https://github.com/gabr1elscf?tab=overview).
 
