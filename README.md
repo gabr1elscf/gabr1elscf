@@ -13,6 +13,10 @@
 </p>
 
 <p align="center">
+  <img src="./assets/name-signature.svg" width="100%" alt="Gabriel Sousa - assinatura animada em azul, ciano e verde neon.">
+</p>
+
+<p align="center">
   <a href="#inicio" title="Voltar ao inicio"><img src="./assets/divider.svg" width="100%" alt="Voltar ao inicio"></a>
 </p>
 
@@ -120,5 +124,5 @@ Minha formação conecta fundamentos de programação à construção de aplica�
 </p>
 
 <p align="center">
-  <img src="./assets/footer-signature.svg" width="100%" alt="Gabriel Sousa - assinatura animada em estilo glitch.">
+  <img src="./assets/footer-signature.svg" width="100%" alt="Gabriel - Transformando ideias em software. Backend e Full-Stack. Engenharia de Software na PUC Minas.">
 </p>
