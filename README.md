@@ -8,7 +8,7 @@
 <p align="center"><strong>Engenharia de Software · PUC Minas</strong><br>Desenvolvimento web e sistemas de gestão</p>
 
 <p align="center">
-<a href="#sobre-mim">Sobre</a> &nbsp;·&nbsp; <a href="#tecnologias-e-ferramentas">Tecnologias</a> &nbsp;·&nbsp; <a href="#projetos-em-destaque">Projetos</a> &nbsp;·&nbsp; <a href="#estatísticas-do-github">Estatísticas</a> &nbsp;·&nbsp; <a href="#contato">Contato</a>
+<a href="#sobre-mim">Sobre</a> &nbsp;·&nbsp; <a href="#tecnologias-e-ferramentas">Tecnologias</a> &nbsp;·&nbsp; <a href="#projetos-acadêmicos">Projetos</a> &nbsp;·&nbsp; <a href="#estatísticas-do-github">Estatísticas</a> &nbsp;·&nbsp; <a href="#contato">Contato</a>
 </p>
 
 ## Sobre mim
@@ -21,7 +21,7 @@ Minha formação conecta fundamentos de programação à construção de aplica�
 
 ## Tecnologias e ferramentas
 
-Tecnologias presentes nos repositórios em destaque:
+Tecnologias presentes nos meus repositórios:
 
 **Linguagens e interface web**
 
@@ -43,27 +43,43 @@ Tecnologias presentes nos repositórios em destaque:
 <img src="assets/icons/git.svg" width="36" height="36" alt="Git" title="Git">
 </p>
 
-**Dados:** arquivos binários nos sistemas em C++ e Java; JSON e json-server no InfraSports. Os projetos apresentados utilizam persistência local, sem um SGBD relacional.
+**Dados:** MySQL no Portal Prefeitura; PostgreSQL no FrameTech; JSON e json-server no InfraSports; arquivos binários no Hotel Descanso Garantido.
 
-## Projetos em destaque
+## Projetos acadêmicos
+
+### [Portal Prefeitura](https://github.com/ICEI-PUC-Minas-PMGES-TI/pmg-es-2026-2-ti3-9577100-algoritmos-e-dados)
+
+<p><a href="https://github.com/ICEI-PUC-Minas-PMGES-TI/pmg-es-2026-2-ti3-9577100-algoritmos-e-dados"><img src="assets/projects/portal-prefeitura.png" width="72" alt="Logo do Portal Prefeitura"></a></p>
+
+**Projeto em equipe.** Modernização de um portal para divulgação de editais, programas de governo e comunicados oficiais, com foco em usabilidade, desempenho e acesso por dispositivos móveis.
+
+**Tecnologias:** PHP · Laravel · MySQL
+
+<sub>Repositório privado: acesso restrito a pessoas autorizadas.</sub>
 
 ### [InfraSports](https://github.com/gabr1elscf/InfraSports-Hospedagem)
 
-Plataforma acadêmica em equipe para descobrir espaços esportivos em Belo Horizonte. Reúne mapa interativo, busca, avaliações, favoritos, cadastro de espaços e organização de treinos.
+<p><a href="https://github.com/gabr1elscf/InfraSports-Hospedagem"><img src="assets/projects/infrasports.png" width="180" alt="Logo do InfraSports"></a></p>
+
+**Projeto em equipe.** Plataforma para descobrir espaços esportivos em Belo Horizonte. Reúne mapa interativo, busca, avaliações, favoritos, cadastro de espaços e organização de treinos.
 
 **Tecnologias:** JavaScript · HTML · CSS · Node.js · Express · Leaflet · json-server
 
 ### [Hotel Descanso Garantido](https://github.com/gabr1elscf/HotelDescansoGarantido)
 
-Sistema de gerenciamento hoteleiro pelo terminal, com cadastro de clientes, funcionários e quartos, controle de estadias, prevenção de conflitos de hospedagem e programa de fidelidade.
+<p><a href="https://github.com/gabr1elscf/HotelDescansoGarantido"><img src="assets/projects/hotel-descanso-garantido.png" width="360" alt="Logo do Hotel Descanso Garantido"></a></p>
+
+**Projeto em equipe.** Sistema de gerenciamento hoteleiro pelo terminal, com cadastro de clientes, funcionários e quartos, controle de estadias, prevenção de conflitos de hospedagem e programa de fidelidade.
 
 **Tecnologias:** C++17 · biblioteca padrão · arquivos binários · CMake/CTest
 
-### [Estoque Fácil](https://github.com/gabr1elscf/ProjetoWeb1)
+### [FrameTech](https://github.com/ICEI-PUC-Minas-PMGES-TI/pmg-es-2026-1-ti2-3740100-frametech)
 
-Aplicação de terminal para gerenciar produtos e categorias, registrar entradas e saídas, acompanhar estoque mínimo e consultar movimentações. Inclui relatórios CSV e persistência local.
+<p><a href="https://github.com/ICEI-PUC-Minas-PMGES-TI/pmg-es-2026-1-ti2-3740100-frametech"><img src="assets/projects/frametech.png" width="300" alt="Logo do FrameTech"></a></p>
 
-**Tecnologias:** Java 17 · biblioteca padrão · arquivos binários · PowerShell
+**Projeto em equipe.** Plataforma para centralizar a solicitação de serviços, o envio de propostas e o acompanhamento do atendimento, facilitando a comunicação entre clientes e prestadores.
+
+**Tecnologias:** React · Vite · Java · Spring Boot · PostgreSQL
 
 [Explorar todos os repositórios →](https://github.com/gabr1elscf?tab=repositories)
 
