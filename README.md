@@ -108,3 +108,7 @@ As métricas refletem os repositórios públicos e a quantidade de código ident
 </p>
 
 <p align="center"><sub>Histórico disponibilizado pelo GitHub · atualização diária com <a href="https://github.com/Platane/snk">Platane/snk</a></sub></p>
+
+<p align="center">
+  <img src="./assets/footer-signature.svg" width="100%" alt="Gabriel — Transformando ideias em software. Backend e Full-Stack. Engenharia de Software na PUC Minas.">
+</p>
