@@ -3,7 +3,7 @@
 <rect x="1" y="1" width="838" height="368" rx="16" fill="#071321" stroke="#174764"/>
 <g font-family="Segoe UI,Arial,sans-serif">
 <text x="26" y="38" font-size="20" fill="#00FF66" font-weight="600">CALENDARIO ISOMETRICO / ULTIMOS 12 MESES</text>
-<text x="26" y="64" font-size="13" fill="#a0b8cc" >@gabr1elscf / 2025-12-21 a 2026-12-21</text>
+<text x="26" y="64" font-size="13" fill="#a0b8cc" >@gabr1elscf / 2025-12-21 a 2026-12-22</text>
 <g class="city">
 <g><title>2025-12-21: 0 contribuicoes</title>
 <polygon points="105.00,110.00 114.91,112.07 105.00,114.13 95.09,112.07" fill="#153047" stroke="#071321" stroke-width=".35"/>
@@ -1122,10 +1122,10 @@
 <polygon points="717.39,228.52 727.30,230.58 727.30,254.58 717.39,252.52" fill="#064361" stroke="#071321" stroke-width=".35"/>
 <polygon points="727.30,226.45 737.21,228.52 727.30,230.58 717.39,228.52" fill="#00FF66" stroke="#071321" stroke-width=".35"/>
 </g>
-<g><title>2026-12-21: 18 contribuicoes</title>
-<polygon points="762.61,241.72 762.61,252.52 752.70,254.58 752.70,243.78" fill="#075a83" stroke="#071321" stroke-width=".35"/>
-<polygon points="742.79,241.72 752.70,243.78 752.70,254.58 742.79,252.52" fill="#064361" stroke="#071321" stroke-width=".35"/>
-<polygon points="752.70,239.65 762.61,241.72 752.70,243.78 742.79,241.72" fill="#1BA9FF" stroke="#071321" stroke-width=".35"/>
+<g><title>2026-12-21: 34 contribuicoes</title>
+<polygon points="762.61,232.12 762.61,252.52 752.70,254.58 752.70,234.18" fill="#075a83" stroke="#071321" stroke-width=".35"/>
+<polygon points="742.79,232.12 752.70,234.18 752.70,254.58 742.79,252.52" fill="#064361" stroke="#071321" stroke-width=".35"/>
+<polygon points="752.70,230.05 762.61,232.12 752.70,234.18 742.79,232.12" fill="#00FF66" stroke="#071321" stroke-width=".35"/>
 </g>
 <g><title>2026-11-28: 0 contribuicoes</title>
 <polygon points="638.40,253.10 648.31,255.17 638.40,257.23 628.49,255.17" fill="#153047" stroke="#071321" stroke-width=".35"/>
@@ -1142,6 +1142,9 @@
 <polygon points="724.51,253.37 724.51,255.17 714.60,257.23 714.60,255.43" fill="#075a83" stroke="#071321" stroke-width=".35"/>
 <polygon points="704.69,253.37 714.60,255.43 714.60,257.23 704.69,255.17" fill="#064361" stroke="#071321" stroke-width=".35"/>
 <polygon points="714.60,251.30 724.51,253.37 714.60,255.43 704.69,253.37" fill="#0875bb" stroke="#071321" stroke-width=".35"/>
+</g>
+<g><title>2026-12-22: 0 contribuicoes</title>
+<polygon points="740.00,253.10 749.91,255.17 740.00,257.23 730.09,255.17" fill="#153047" stroke="#071321" stroke-width=".35"/>
 </g>
 <g><title>2026-12-05: 0 contribuicoes</title>
 <polygon points="651.10,255.75 661.01,257.82 651.10,259.88 641.19,257.82" fill="#153047" stroke="#071321" stroke-width=".35"/>
@@ -1166,9 +1169,9 @@
 <polygon points="676.50,261.05 686.41,263.12 676.50,265.18 666.59,263.12" fill="#153047" stroke="#071321" stroke-width=".35"/>
 </g>
 </g>
-<text x="26" y="304" font-size="19" fill="#00FF66" font-weight="600">273 contribuicoes</text>
+<text x="26" y="304" font-size="19" fill="#00FF66" font-weight="600">289 contribuicoes</text>
 <text x="300" y="304" font-size="17" fill="#1BA9FF" >31 dias ativos</text>
 <text x="560" y="304" font-size="17" fill="#e6edf3" >Pico: 40 / dia</text>
 <text x="26" y="336" font-size="12" fill="#a0b8cc" >Altura proporcional ao total diario / dados disponibilizados pelo GitHub</text>
-<text x="26" y="356" font-size="11" fill="#a0b8cc" >Coleta: 2026-12-21 15:12 UTC</text>
+<text x="26" y="356" font-size="11" fill="#a0b8cc" >Coleta: 2026-12-22 14:31 UTC</text>
 </g></svg>
