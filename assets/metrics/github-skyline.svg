@@ -3,16 +3,19 @@
 <rect x="1" y="1" width="838" height="368" rx="16" fill="#071321" stroke="#174764"/>
 <g font-family="Segoe UI,Arial,sans-serif">
 <text x="26" y="38" font-size="20" fill="#00FF66" font-weight="600">SKYLINE / 2027</text>
-<text x="26" y="64" font-size="13" fill="#a0b8cc" >@gabr1elscf / 2027-01-01 a 2027-01-01</text>
+<text x="26" y="64" font-size="13" fill="#a0b8cc" >@gabr1elscf / 2027-01-01 a 2027-01-02</text>
 <style>.city{animation:float 7s ease-in-out infinite}@keyframes float{50%{transform:translateY(-3px)}}@media(prefers-reduced-motion:reduce){.city{animation:none}}</style>
 <g class="city">
 <g><title>2027-01-01: 0 contribuicoes</title>
 <polygon points="112.50,247.00 122.25,246.68 132.00,249.33 122.25,249.65" fill="#153047" stroke="#071321" stroke-width=".35"/>
+</g>
+<g><title>2027-01-02: 0 contribuicoes</title>
+<polygon points="125.00,250.40 134.75,250.08 144.50,252.73 134.75,253.05" fill="#153047" stroke="#071321" stroke-width=".35"/>
 </g>
 </g>
 <text x="26" y="304" font-size="19" fill="#00FF66" font-weight="600">0 contribuicoes</text>
 <text x="300" y="304" font-size="17" fill="#1BA9FF" >0 dias ativos</text>
 <text x="560" y="304" font-size="17" fill="#e6edf3" >Pico: 0 / dia</text>
 <text x="26" y="336" font-size="12" fill="#a0b8cc" >Altura proporcional ao total diario / dados disponibilizados pelo GitHub</text>
-<text x="26" y="356" font-size="11" fill="#a0b8cc" >Coleta: 2027-01-01 15:18 UTC</text>
+<text x="26" y="356" font-size="11" fill="#a0b8cc" >Coleta: 2027-01-02 13:59 UTC</text>
 </g></svg>
